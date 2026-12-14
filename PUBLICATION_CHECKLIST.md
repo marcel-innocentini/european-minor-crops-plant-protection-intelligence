@@ -59,8 +59,8 @@ Preferred analytical version: **v0.2.0 strict-v2 public release**
 - [x] Tagged public release v0.2.0
 - [x] Local strict-v2 release build/validation procedure passed
 - [x] External SHA-256 manifest procedure implemented
-- [x] Zenodo archive
-- [x] Real DOI inserted: 10.5281/zenodo.25207467
+- [ ] Zenodo archive — record prepared; final Publish pending
+- [x] Zenodo version DOI reserved: 10.5281/zenodo.25207467
 
 ## Candidate package
 - [x] Requirement-to-project evidence structure
