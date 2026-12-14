@@ -1,0 +1,320 @@
+code_crop,crop_name,crop_qualifier,crop_pest_pairs,unique_pests,official_priority_points,sum_frequency,max_pair_priority_points,max_pair_frequency,member_countries_count,member_countries,zones_count,zones,functions_count,top_pair_pest_code,top_pair_pest_name,top_pair_common_name,top_pair_points,top_pair_frequency,crop_status_records,crop_status_countries,minor_country_records,major_country_records,latest_crop_status_year,minor_share_reported,official_points_rank,country_spread_rank,pest_diversity_rank
+DAUCS,carrot,,99,93,373.0,238.0,41.0,14.0,23,"AT,BE,CH,CY,DE,DK,EE,ES,FI,FR,GB,HU,IE,IT,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",8,PSILRO,Chamaepsila rosae,carrot fly,41.0,14.0,20.0,18.0,14.0,6.0,2025.0,0.7,1,1,2
+FRAAN,strawberry,,66,63,352.0,166.0,48.0,15.0,22,"AT,BE,CH,DE,DK,EE,ES,FI,FR,GB,HU,IE,IT,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",8,DROSSU,Drosophila suzukii,spotted wing drosophila,48.0,15.0,16.0,16.0,13.0,3.0,2025.0,0.8125,2,3,6
+3ORTC,ornamental plants (terrestrial),,177,168,348.0,293.0,17.0,9.0,14,"AT,BE,DE,DK,EE,FI,FR,GB,HU,IT,NL,NO,SE,SI",3,"Central,Northern,Southern",8,MHTPO,Marchantia polymorpha,moss/liverwort,17.0,7.0,24.0,11.0,21.0,3.0,2025.0,0.875,3,20,1
+ALLCE,onion,,64,56,339.0,189.0,43.0,14.0,23,"AT,BE,CH,CY,DE,DK,EE,ES,FI,FR,GB,HU,IE,IT,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",6,PERODE,Peronospora destructor,downy mildew,43.0,14.0,29.0,20.0,23.0,6.0,2025.0,0.7931034482758621,4,1,9
+HUMLU,hop,,29,25,321.0,181.0,29.0,14.0,13,"AT,BE,CZ,DE,EE,ES,FR,GB,NO,PL,SE,SI,SK",3,"Central,Northern,Southern",4,PSPEHU,Pseudoperonospora humuli,downy mildew,29.0,14.0,19.0,18.0,17.0,2.0,2025.0,0.8947368421052632,5,25,37
+RUBID,raspberry,,56,52,302.0,156.0,54.0,19.0,22,"AT,BE,CH,DE,DK,EE,FI,FR,GB,GR,HU,IE,IT,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",7,DROSSU,Drosophila suzukii,spotted wing drosophila,54.0,19.0,20.0,20.0,20.0,0.0,2025.0,1.0,6,3,11
+MABSD,apple,,82,72,294.0,159.0,30.0,9.0,20,"AT,BE,CH,DE,DK,EE,ES,FI,FR,GB,HU,IE,IT,LT,LV,NL,NO,PT,SE,SK",3,"Central,Northern,Southern",8,VENTIN,Venturia inaequalis,scab of apple,30.0,9.0,19.0,18.0,7.0,12.0,2025.0,0.3684210526315789,7,6,4
+BRSOL,white cabbage,,50,49,267.0,167.0,40.0,16.0,22,"BE,CH,CY,DE,DK,EE,ES,FI,FR,GB,HU,IE,IT,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",4,HYLERA,Delia radicum,cabbage root fly,40.0,16.0,17.0,15.0,16.0,1.0,2025.0,0.9411764705882353,8,3,16
+CUMSA,cucumber,,74,68,265.0,158.0,26.0,9.0,18,"BE,CH,DE,DK,EE,ES,FI,GB,IE,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",9,ERYSCI,Golovinomyces cichoracearum,powdery mildew,26.0,8.0,26.0,20.0,24.0,2.0,2025.0,0.9230769230769231,9,9,5
+LYPES,tomato,,66,62,232.0,149.0,26.0,9.0,18,"BE,CH,DE,DK,EE,FI,FR,GB,HU,IE,IT,LT,NL,NO,PT,SE,SI,SK",3,"Central,Northern,Southern",9,VASALY,Aculops lycopersici,tomato mite,26.0,9.0,24.0,20.0,16.0,8.0,2025.0,0.6666666666666666,10,9,7
+3ORHC,ornamental herbaceous plants,pot plants (NNNZT),94,92,216.0,150.0,21.0,8.0,10,"AT,BE,DE,DK,EE,FI,HU,NL,SE,SI",2,"Central,Northern",8,FRANOC,Frankliniella occidentalis,western flower thrips,21.0,7.0,4.0,2.0,4.0,0.0,2025.0,1.0,11,49,3
+NIOTA,tobacco,,38,36,199.0,184.0,14.0,8.0,8,"CH,ES,FR,GR,HU,IT,MK,PL",2,"Central,Southern",5,PEROTA,Peronospora hyoscyami,downy mildew,14.0,8.0,15.0,14.0,15.0,0.0,2025.0,1.0,12,60,21
+LACSA,lettuce,,53,50,189.0,120.0,22.0,12.0,18,"BE,CH,DE,DK,EE,FI,FR,GB,HU,IT,LT,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",4,NASORN,Nasonovia ribisnigri,aphids,22.0,9.0,18.0,18.0,15.0,3.0,2025.0,0.8333333333333334,13,9,14
+PRNDO,european plum,,56,50,172.0,120.0,24.0,9.0,19,"AT,BE,CH,CY,DE,EE,FI,FR,HU,IT,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",6,LASPFU,Grapholita funebrana,plum fruit moth,24.0,9.0,21.0,20.0,18.0,3.0,2025.0,0.8571428571428571,14,8,14
+PYUCO,pear,,44,39,145.0,100.0,17.0,8.0,20,"AT,BE,CH,DE,DK,EE,ES,FI,FR,GB,IT,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",5,PSYLPI,Cacopsylla pyri,pear psylla,17.0,8.0,21.0,20.0,13.0,8.0,2025.0,0.6190476190476191,15,6,19
+RIBNI,black currant,,35,31,135.0,84.0,25.0,13.0,18,"AT,BE,CH,DE,EE,FI,FR,GB,IT,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",5,ERPHRI,Cecidophyopsis ribis,black currant gall mite,25.0,13.0,17.0,17.0,17.0,0.0,2025.0,1.0,16,9,25
+BRSOK,broccoli,,30,30,131.0,93.0,27.0,12.0,17,"BE,CH,DE,DK,EE,FI,GB,IT,LT,LV,NL,NO,PL,PT,SE,SI,SK",3,"Central,Northern,Southern",4,HYLERA,Delia radicum,cabbage root fly,27.0,12.0,21.0,20.0,20.0,1.0,2025.0,0.9523809523809523,17,13,28
+CPSAN,sweet pepper,,62,59,130.0,93.0,10.0,5.0,13,"BE,CH,EE,ES,FI,FR,GB,LT,NL,NO,SE,SI,SK",3,"Central,Northern,Southern",7,TETRUR,Tetranychus urticae,two-spotted spider mite,10.0,4.0,20.0,17.0,16.0,4.0,2025.0,0.8,18,25,8
+RUBFR,blackberry,,34,31,126.0,69.0,25.0,10.0,14,"BE,CH,DE,EE,GB,HU,IE,IT,NL,NO,PT,SE,SI,SK",3,"Central,Northern,Southern",4,DROSSU,Drosophila suzukii,spotted wing drosophila,25.0,10.0,17.0,17.0,17.0,0.0,2025.0,1.0,19,20,25
+BRSOB,cauliflower,,39,38,115.0,88.0,24.0,12.0,16,"BE,DE,DK,EE,ES,FI,FR,HU,IT,LV,NL,NO,PL,SE,SI,SK",3,"Central,Northern,Southern",4,HYLERA,Delia radicum,cabbage root fly,24.0,12.0,20.0,20.0,18.0,2.0,2025.0,0.9,20,15,20
+VACCO,blueberry,,26,23,115.0,59.0,33.0,12.0,16,"AT,BE,CH,DE,EE,ES,GB,IE,IT,LT,LV,NO,PL,PT,SE,SI",3,"Central,Northern,Southern",4,DROSSU,Drosophila suzukii,spotted wing drosophila,33.0,12.0,14.0,14.0,14.0,0.0,2025.0,1.0,20,15,41
+PIBSX,peas,,47,46,115.0,113.0,8.0,8.0,14,"AT,BE,CH,DE,EE,FI,GB,IT,NL,NO,PT,SE,SI,SK",3,"Central,Northern,Southern",6,HYLEPL,Delia platura,onion maggot,8.0,5.0,32.0,21.0,23.0,9.0,2025.0,0.71875,20,20,17
+PRNCF,cherry plum,,36,33,111.0,66.0,16.0,5.0,7,"AT,BE,EE,ES,NO,SE,SK",3,"Central,Northern,Southern",6,RHAGCE,Rhagoletis cerasi,cherry fruit fly,16.0,5.0,2.0,2.0,2.0,0.0,2025.0,1.0,23,66,22
+SPQOL,spinach,,36,33,102.0,79.0,19.0,10.0,16,"BE,CH,CY,DE,EE,FI,FR,GB,HU,IT,LT,NL,PL,PT,SE,SI",3,"Central,Northern,Southern",4,PEROFS,Peronospora farinosa f. sp. spinaciae,downy mildew,19.0,10.0,20.0,20.0,20.0,0.0,2025.0,1.0,24,15,22
+ALLPO,leek,,46,41,101.0,75.0,26.0,11.0,17,"BE,CH,DE,DK,EE,FI,FR,GB,HU,IE,IT,LT,LV,NL,NO,SE,SI",3,"Central,Northern,Southern",5,THRITB,Thrips tabaci,onion thrips,26.0,11.0,17.0,16.0,16.0,1.0,2025.0,0.9411764705882353,25,13,18
+CUMME,melon,,55,53,100.0,91.0,9.0,5.0,9,"AT,EE,ES,FR,HU,PT,SE,SI,SK",3,"Central,Northern,Southern",6,PSPECU,Pseudoperonospora cubensis,downy mildew,9.0,4.0,17.0,16.0,14.0,3.0,2025.0,0.8235294117647058,26,54,10
+ALLSA,garlic,,31,29,96.0,65.0,12.0,6.0,13,"AT,CY,DK,EE,ES,FR,HU,LT,LV,PT,SE,SI,SK",3,"Central,Northern,Southern",7,HYLEAN,Delia antiqua,onion fly,12.0,6.0,20.0,19.0,20.0,0.0,2025.0,1.0,27,25,29
+VICFX,broad beans,,35,31,94.0,72.0,7.0,7.0,14,"BE,CH,CY,DE,EE,FR,GB,HU,NL,NO,PT,SE,SI,SK",3,"Central,Northern,Southern",4,APHIFA,Aphis fabae,aphids,7.0,7.0,22.0,16.0,17.0,5.0,2025.0,0.7727272727272727,28,20,25
+PARCR,garden parsley,,41,26,90.0,64.0,10.0,5.0,15,"AT,BE,CH,CY,DK,EE,FR,IE,IT,NL,NO,PT,SE,SI,SK",3,"Central,Northern,Southern",3,3DICOT,dicotyledonous weeds,dicotyledonous weeds,10.0,2.0,18.0,16.0,18.0,0.0,2025.0,1.0,29,18,33
+PRNAV,sweet cherry,,26,24,89.0,44.0,36.0,11.0,15,"AT,BE,CH,CY,DE,DK,ES,GB,IE,IT,NL,NO,PL,PT,SI",3,"Central,Northern,Southern",5,DROSSU,Drosophila suzukii,spotted wing drosophila,36.0,11.0,20.0,20.0,18.0,2.0,2025.0,0.9,30,18,39
+AGARBI,button mushroom,,18,14,89.0,61.0,16.0,10.0,12,"BE,EE,ES,FR,GB,HU,IE,NL,NO,PL,SE,SI",3,"Central,Northern,Southern",3,VERTFU,Lecanicillium fungicola,Verticillium,16.0,10.0,14.0,14.0,14.0,0.0,2025.0,1.0,30,30,81
+SOLME,aubergine,,51,51,87.0,81.0,5.0,4.0,8,"CH,EE,FR,HU,LT,NL,SE,SI",3,"Central,Northern,Southern",4,BEMITA,Bemisia tabaci,silver-leaf whitefly,5.0,2.0,22.0,20.0,22.0,0.0,2025.0,1.0,32,60,12
+APUGV,wild celery,,20,19,84.0,52.0,14.0,8.0,13,"AT,CH,DK,EE,ES,FI,FR,HU,IT,NL,SE,SI,SK",3,"Central,Northern,Southern",4,PSILRO,Chamaepsila rosae,carrot fly,14.0,8.0,11.0,8.0,11.0,0.0,2025.0,1.0,33,25,62
+PUNGR,pomegranate,,19,19,84.0,27.0,9.0,3.0,4,"CY,GR,IT,PT",1,Southern,3,BOTRCI,Botrytis cinerea,grey mould,9.0,3.0,5.0,5.0,5.0,0.0,2025.0,1.0,33,98,62
+CUUPG,courgette,,53,51,80.0,75.0,9.0,7.0,11,"BE,EE,FR,GB,IE,LT,LV,NL,NO,SE,SI",3,"Central,Northern,Southern",6,PODOXA,Podosphaera xanthii,powdery mildew,9.0,7.0,16.0,13.0,15.0,1.0,2025.0,0.9375,35,40,12
+BRSRR,turnips,,18,18,78.0,44.0,27.0,11.0,14,"BE,CH,DE,EE,ES,FI,FR,IE,NL,NO,PT,SE,SI,SK",3,"Central,Northern,Southern",3,HYLERA,Delia radicum,cabbage root fly,27.0,11.0,20.0,18.0,20.0,0.0,2025.0,1.0,36,20,69
+PHSVX,french beans,,30,28,76.0,68.0,8.0,6.0,12,"BE,DE,EE,FR,HU,IT,NL,NO,PT,SE,SI,SK",3,"Central,Northern,Southern",6,TETRUR,Tetranychus urticae,two-spotted spider mite,8.0,5.0,33.0,18.0,29.0,4.0,2025.0,0.8787878787878788,37,30,30
+BRSOF,Brussels sprouts,,26,26,75.0,57.0,15.0,9.0,11,"BE,CH,DK,EE,FI,GB,NL,NO,PL,SE,SI",2,"Central,Northern",4,HYLERA,Delia radicum,cabbage root fly,15.0,9.0,18.0,18.0,17.0,1.0,2025.0,0.9444444444444444,38,40,33
+PAVSA,parsnip,,28,27,69.0,44.0,10.0,7.0,11,"BE,DK,EE,FI,GB,IE,NL,NO,SE,SI,SK",2,"Central,Northern",5,PSILRO,Chamaepsila rosae,carrot fly,10.0,7.0,19.0,19.0,19.0,0.0,2025.0,1.0,39,40,31
+APUGD,celery,,30,26,68.0,47.0,14.0,8.0,11,"CY,DE,DK,EE,FR,GB,HU,IE,NO,SE,SI",3,"Central,Northern,Southern",4,SEPTAP,Septoria apiicola,Septoria,14.0,8.0,12.0,11.0,12.0,0.0,2025.0,1.0,40,40,33
+PAPSO,poppy,,33,21,67.0,52.0,10.0,5.0,8,"AT,EE,ES,FR,HU,PT,SI,SK",3,"Central,Northern,Southern",3,CHEAL,Chenopodium album,"fat-hen, white goosefoot",10.0,5.0,13.0,13.0,13.0,0.0,2025.0,1.0,41,60,49
+PRNPS,"peach, nectarine",,26,25,64.0,40.0,9.0,5.0,11,"AT,BE,CH,CY,DE,EE,ES,FR,HU,SI,SK",3,"Central,Northern,Southern",3,DROSSU,Drosophila suzukii,spotted wing drosophila,9.0,5.0,18.0,16.0,14.0,4.0,2025.0,0.7777777777777778,42,40,37
+3HERC,herb crops,,22,15,64.0,39.0,15.0,7.0,11,"AT,BE,DE,DK,EE,FI,FR,NL,PT,SE,SI",3,"Central,Northern,Southern",2,POAAN,Poa annua,annual meadow grass,15.0,7.0,6.0,4.0,6.0,0.0,2025.0,1.0,42,40,77
+PRNAR,apricot,,21,20,63.0,35.0,14.0,7.0,12,"AT,BE,CH,CY,DE,EE,ES,HU,LT,SE,SI,SK",3,"Central,Northern,Southern",4,DROSSU,Drosophila suzukii,spotted wing drosophila,14.0,7.0,17.0,16.0,15.0,2.0,2025.0,0.8823529411764706,44,30,56
+BEAVD,beetroot,,28,27,62.0,51.0,13.0,7.0,12,"BE,DK,EE,FR,GB,HU,LT,NL,NO,SE,SI,SK",3,"Central,Northern,Southern",4,CERCBE,Cercospora beticola,Cercospora,13.0,7.0,22.0,20.0,21.0,1.0,2025.0,0.9545454545454546,45,30,31
+ALLFI,welsh onion,,28,22,62.0,50.0,15.0,7.0,12,"AT,BE,CY,DE,EE,GB,HU,IE,PL,SE,SI,SK",3,"Central,Northern,Southern",5,THRITB,Thrips tabaci,onion thrips,15.0,7.0,13.0,13.0,13.0,0.0,2025.0,1.0,45,30,46
+RIBRU,red and white currants,,26,26,61.0,38.0,11.0,6.0,12,"AT,CH,DE,EE,HU,IT,LV,NL,NO,PT,SE,SI",3,"Central,Northern,Southern",3,SYNATI,Synanthedon tipuliformis,currant borer,11.0,6.0,17.0,17.0,17.0,0.0,2025.0,1.0,47,30,33
+FIUCA,figs,,12,11,60.0,21.0,14.0,5.0,6,"CY,ES,FR,GR,PT,SI",2,"Central,Southern",3,CERTCA,Ceratitis capitata,mediterranean fruit fly,14.0,5.0,9.0,9.0,9.0,0.0,2025.0,1.0,48,75,96
+RAPSN,black Spanish radish,,21,19,55.0,44.0,10.0,6.0,9,"BE,CH,DE,EE,FR,NL,NO,SE,SI",3,"Central,Northern,Southern",4,PEROPA,Hyaloperonospora parasitica,downy mildew,10.0,6.0,8.0,8.0,7.0,1.0,2025.0,0.875,49,54,62
+ASPOF,asparagus,,19,18,53.0,39.0,11.0,5.0,13,"BE,CH,EE,FI,FR,GB,GR,HU,LT,NL,NO,SE,SI",3,"Central,Northern,Southern",3,FUSAAS,Fusarium oxysporum f. sp. asparagi,Fusarium,11.0,5.0,18.0,17.0,17.0,1.0,2025.0,0.9444444444444444,50,25,69
+BRSNA,swedish turnip,,22,22,53.0,30.0,19.0,7.0,7,"BE,EE,FI,IE,NO,SE,SI",2,"Central,Northern",3,HYLERA,Delia radicum,cabbage root fly,19.0,7.0,18.0,18.0,18.0,0.0,2025.0,1.0,50,66,46
+CPSFR,chilli,,33,33,53.0,53.0,4.0,4.0,6,"EE,HU,NL,SE,SI,SK",2,"Central,Northern",4,MYZUPE,Myzus persicae,green peach aphid,4.0,4.0,6.0,6.0,5.0,1.0,2025.0,0.8333333333333334,50,75,22
+VITVI,grapevine,,27,23,51.0,38.0,7.0,4.0,10,"BE,CH,CY,EE,GB,HU,IT,NL,PT,SE",3,"Central,Northern,Southern",6,DROSSU,Drosophila suzukii,spotted wing drosophila,7.0,4.0,23.0,18.0,10.0,13.0,2025.0,0.43478260869565216,53,49,41
+OCIBA,basil,,23,14,50.0,32.0,16.0,10.0,12,"BE,CH,CY,DK,EE,FI,FR,HU,IT,PT,SE,SI",3,"Central,Northern,Southern",3,PEROBE,Peronospora belbahrii,downy mildew,16.0,10.0,11.0,11.0,11.0,0.0,2025.0,1.0,54,30,81
+RIBUC,gooseberry,,21,21,50.0,40.0,12.0,7.0,11,"BE,DE,EE,HU,IT,LV,NL,NO,SE,SI,SK",3,"Central,Northern,Southern",4,DROSSU,Drosophila suzukii,spotted wing drosophila,12.0,7.0,17.0,17.0,17.0,0.0,2025.0,1.0,54,40,49
+APUGR,celeriac,,27,24,50.0,38.0,10.0,7.0,10,"BE,DK,EE,FI,IE,NL,NO,SE,SI,SK",2,"Central,Northern",3,PSILRO,Chamaepsila rosae,carrot fly,10.0,7.0,19.0,18.0,19.0,0.0,2025.0,1.0,54,49,39
+ATIDE,kiwi,,12,11,47.0,17.0,6.0,3.0,6,"ES,FR,GR,IT,PT,SI",2,"Central,Southern",4,PSDMAK,Pseudomonas syringae pv. actinidiae,bacteria,6.0,3.0,10.0,10.0,8.0,2.0,2025.0,0.8,57,75,96
+PIAVE,pistachio,,11,11,43.0,13.0,5.0,2.0,3,"ES,FR,GR",1,Southern,3,EURTPL,Eurytoma plotnikovi,pistachio seed wasp,5.0,2.0,5.0,5.0,5.0,0.0,2025.0,1.0,58,114,96
+CUUPE,marrow,,19,19,42.0,37.0,6.0,6.0,12,"AT,DK,EE,GB,HU,IT,LT,NO,PT,SE,SI,SK",3,"Central,Northern,Southern",5,TETRUR,Tetranychus urticae,two-spotted spider mite,6.0,6.0,21.0,19.0,20.0,1.0,2025.0,0.9523809523809523,59,30,62
+LACSC,head lettuce,,11,11,42.0,33.0,9.0,8.0,11,"DE,DK,EE,FI,GB,HU,IE,NL,NO,SE,SI",2,"Central,Northern",2,SCLESC,Sclerotinia sclerotiorum,white mould,9.0,6.0,7.0,7.0,6.0,1.0,2025.0,0.8571428571428571,59,40,96
+IUGRE,walnut,,13,12,42.0,21.0,13.0,4.0,5,"EE,ES,FR,HU,SI",3,"Central,Northern,Southern",4,XANTJU,Xanthomonas arboricola pv. juglandis,bacteria,13.0,4.0,16.0,16.0,16.0,0.0,2025.0,1.0,59,87,89
+BRSOG,kohlrabi,,15,14,41.0,37.0,12.0,9.0,12,"BE,CH,DE,DK,EE,FR,HU,IT,NL,SE,SI,SK",3,"Central,Northern,Southern",3,HYLERA,Delia radicum,cabbage root fly,12.0,9.0,17.0,16.0,17.0,0.0,2025.0,1.0,62,30,81
+BRSCH,pak-choi,,21,21,40.0,38.0,8.0,6.0,9,"AT,DK,EE,GB,LV,NL,NO,PT,SI",3,"Central,Northern,Southern",2,HYLERA,Delia radicum,cabbage root fly,8.0,6.0,13.0,12.0,13.0,0.0,2025.0,1.0,63,54,49
+SOLTU,potato,,21,20,39.0,28.0,8.0,3.0,12,"AT,CH,CY,EE,ES,FR,GB,IT,NL,NO,PT,SK",3,"Central,Northern,Southern",6,AGRILI,Agriotes lineatus,wireworm,8.0,3.0,31.0,21.0,6.0,25.0,2025.0,0.1935483870967742,64,30,56
+ERUVE,salad rockets,,25,21,39.0,34.0,5.0,5.0,10,"CH,DE,EE,FR,IT,NL,NO,PT,SE,SI",3,"Central,Northern,Southern",3,BREMLA,Bremia lactucae,downy mildew,5.0,5.0,16.0,14.0,16.0,0.0,2025.0,1.0,64,49,49
+CUUMA,giant pumpkin,,11,11,36.0,21.0,12.0,6.0,10,"EE,GB,IE,IT,LT,NO,PT,SE,SI,SK",3,"Central,Northern,Southern",4,ERYSCI,Golovinomyces cichoracearum,powdery mildew,12.0,6.0,17.0,16.0,17.0,0.0,2025.0,1.0,66,49,96
+PRNCE,sour cherry,,19,18,36.0,26.0,8.0,4.0,6,"AT,DE,FR,LV,NL,SI",3,"Central,Northern,Southern",3,DROSSU,Drosophila suzukii,spotted wing drosophila,8.0,4.0,15.0,15.0,13.0,2.0,2025.0,0.8666666666666667,66,75,69
+ORYSA,rice,,12,12,35.0,15.0,6.0,2.0,5,"ES,FR,HU,IT,PT",2,"Central,Southern",3,HETRO,Heteranthera rotundifolia,Heteranthera rotundifolia,6.0,1.0,9.0,9.0,5.0,4.0,2025.0,0.5555555555555556,68,87,89
+ABMES,okra,,19,19,35.0,23.0,5.0,2.0,3,"CY,GR,SI",2,"Central,Southern",5,BEMITA,Bemisia tabaci,silver-leaf whitefly,5.0,2.0,8.0,8.0,8.0,0.0,2025.0,1.0,68,114,62
+PHSVN,dwarf french bean,,23,20,34.0,33.0,5.0,3.0,11,"AT,DE,EE,FR,GB,HU,IT,NL,NO,SE,SI",3,"Central,Northern,Southern",3,HELIAR,Helicoverpa armigera,bollworm,5.0,3.0,7.0,6.0,7.0,0.0,2025.0,1.0,70,40,56
+IPOBA,sweet potato,,21,21,34.0,25.0,4.0,3.0,7,"CH,CY,DK,FR,HU,PT,SE",3,"Central,Northern,Southern",4,3ANDIT,annual dicotyledonous weeds,annual broadleaf weed,4.0,1.0,14.0,14.0,14.0,0.0,2025.0,1.0,70,66,49
+BRSOA,kale,,14,14,32.0,30.0,8.0,7.0,9,"DE,DK,EE,FI,GB,NO,PT,SE,SI",3,"Central,Northern,Southern",2,PEROPA,Hyaloperonospora parasitica,downy mildew,8.0,5.0,11.0,11.0,11.0,0.0,2025.0,1.0,72,54,81
+LIUUT,flax,,23,23,32.0,34.0,6.0,6.0,8,"BE,EE,FR,GB,NL,SE,SI,SK",3,"Central,Northern,Southern",4,APHTEU,Aphthona euphorbiae,flea beetles,6.0,6.0,25.0,20.0,25.0,0.0,2025.0,1.0,72,60,41
+MNGIN,mango,,15,15,32.0,17.0,8.0,2.0,2,"FR,PT",1,Southern,4,GLOMCI,Glomerella cingulata,anthracnose,8.0,2.0,6.0,6.0,6.0,0.0,2025.0,1.0,72,142,77
+VIGSI,cowpea,,9,9,32.0,9.0,4.0,1.0,1,CY,1,Southern,3,UROMAP,Uromyces appendiculatus,rust,4.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,72,174,112
+BEAVF,swiss chard,,10,10,31.0,19.0,8.0,5.0,5,"CH,EE,IT,SE,SI",3,"Central,Northern,Southern",3,CERCBE,Cercospora beticola,Cercospora,8.0,5.0,8.0,8.0,8.0,0.0,2025.0,1.0,76,87,106
+PIBSA,field peas,,19,19,31.0,22.0,4.0,3.0,3,"EE,SE,SI",2,"Central,Northern",3,BRCHRU,Bruchus rufimanus,weevils,4.0,1.0,21.0,13.0,18.0,3.0,2025.0,0.8571428571428571,76,114,62
+BRSNN,oilseed rape,,12,12,29.0,20.0,11.0,5.0,5,"CH,EE,LV,NL,SK",2,"Central,Northern",2,PSYICH,Psylliodes chrysocephala,flea beetles,11.0,5.0,20.0,16.0,11.0,9.0,2025.0,0.55,78,87,89
+NNNBA,nursery stock plants,,17,17,29.0,17.0,4.0,1.0,3,"DK,EE,NL",2,"Central,Northern",4,FRANOC,Frankliniella occidentalis,western flower thrips,4.0,1.0,,,,,,,78,114,73
+CITLA,watermelon,,16,16,28.0,26.0,5.0,5.0,7,"EE,ES,HU,LT,PT,SI,SK",3,"Central,Northern,Southern",5,FUSANV,Fusarium oxysporum f. sp. niveum,fusarium,5.0,5.0,20.0,19.0,17.0,3.0,2025.0,0.85,80,66,75
+CSNSA,chestnut,,11,10,28.0,19.0,10.0,4.0,7,"CH,FR,GR,HU,PT,SI,SK",2,"Central,Southern",2,ENDOPA,Cryphonectria parasitica,chestnut blight,10.0,4.0,10.0,10.0,8.0,2.0,2025.0,0.8,80,66,106
+BRSJU,brown mustard,,12,12,27.0,24.0,6.0,3.0,5,"AT,DK,EE,NL,SI",2,"Central,Northern",2,PHYEFL,Phyllotreta flexuosa,flea beetles,6.0,3.0,13.0,12.0,13.0,0.0,2025.0,1.0,82,87,89
+BEAVV,"chard beet, leaf beet",,11,11,27.0,24.0,7.0,4.0,5,"EE,IT,NL,SE,SI",3,"Central,Northern,Southern",2,APHIFA,Aphis fabae,aphids,7.0,4.0,12.0,12.0,12.0,0.0,2025.0,1.0,82,87,96
+CYUCA,cardoons,,13,12,27.0,21.0,7.0,4.0,4,"EE,FR,IT,SI",3,"Central,Northern,Southern",3,BREMLA,Bremia lactucae,downy mildew,7.0,4.0,10.0,10.0,9.0,1.0,2025.0,0.9,82,98,89
+PRNDU,sweet almond,,9,9,27.0,13.0,15.0,4.0,4,"ES,FR,HU,SI",2,"Central,Southern",2,EURTAM,Eurytoma amygdali,Eurytoma,15.0,4.0,9.0,9.0,7.0,2.0,2025.0,0.7777777777777778,82,98,112
+GLXMA,soya beans,,20,20,26.0,23.0,4.0,2.0,5,"EE,HU,IT,NL,SI",3,"Central,Northern,Southern",5,SCLESC,Sclerotinia sclerotiorum,white mould,4.0,1.0,23.0,17.0,15.0,8.0,2025.0,0.6521739130434783,86,87,56
+PIEAB,norway spruce,,12,7,26.0,17.0,4.0,2.0,3,"EE,FI,SE",1,Northern,2,MICRAG,Microtus agrestis,short-tailed vole,4.0,1.0,5.0,5.0,4.0,1.0,2025.0,0.8,86,114,129
+CIEAR,chickpeas,,7,7,25.0,10.0,4.0,4.0,5,"EE,GR,IT,SI,SK",3,"Central,Northern,Southern",5,UROMCA,Uromyces ciceris-arietini,rust,4.0,4.0,15.0,13.0,15.0,0.0,2025.0,1.0,88,87,129
+CYUSC,globe artichoke,,9,9,25.0,10.0,4.0,2.0,4,"CY,FR,GR,IT",1,Southern,4,APHIFA,Aphis fabae,aphids,4.0,1.0,15.0,15.0,15.0,0.0,2025.0,1.0,88,98,112
+VLLLO,lamb's lettuce,,11,10,23.0,22.0,5.0,6.0,8,"AT,CH,EE,IT,NL,PT,SE,SI",3,"Central,Northern,Southern",4,PEROVA,Peronospora valerianellae,downy mildew,5.0,6.0,18.0,17.0,18.0,0.0,2025.0,1.0,90,60,106
+ZEAMX,maize,,23,23,23.0,25.0,4.0,2.0,6,"CH,EE,FR,GB,GR,PT",3,"Central,Northern,Southern",5,AGROSE,Agrotis segetum,caterpillars,4.0,1.0,34.0,22.0,6.0,28.0,2025.0,0.17647058823529413,90,75,41
+FAGES,buckwheat,,7,7,23.0,12.0,6.0,3.0,6,"EE,FI,HU,LV,SI,SK",2,"Central,Northern",2,AGRRE,Elymus repens,couchgrass,6.0,1.0,16.0,16.0,15.0,1.0,2025.0,0.9375,90,75,129
+ZEAMS,sweet corn,,16,14,23.0,17.0,4.0,2.0,3,"FR,GB,IT",2,"Central,Southern",5,3MNCOT,monocotyledonous weeds,monocotyledonous weeds,4.0,1.0,18.0,18.0,17.0,1.0,2025.0,0.9444444444444444,90,114,81
+VACMA,cranberry,,9,9,23.0,14.0,6.0,3.0,3,"EE,LV,SI",2,"Central,Northern",3,PHYSVA,Phyllosticta vaccinii,fruit rot,6.0,3.0,11.0,11.0,11.0,0.0,2025.0,1.0,90,114,112
+SINAL,white mustard,,8,8,23.0,23.0,3.0,3.0,3,"EE,SI,SK",2,"Central,Northern",2,MELIAE,Brassicogethes aeneus,pollen beetle,3.0,3.0,17.0,15.0,16.0,1.0,2025.0,0.9411764705882353,90,114,122
+3VEGC,Seed production of vegetable crops,grown for seed for propagation (3SEEDD),21,21,23.0,21.0,4.0,1.0,2,"FR,NL",2,"Central,Southern",3,MYZUSP,Myzus sp.,aphids,4.0,1.0,9.0,7.0,9.0,0.0,2025.0,1.0,90,142,49
+MUBPA,banana,,8,8,23.0,8.0,4.0,1.0,2,"CY,PT",1,Southern,3,COSMSO,Cosmopolites sordidus,weevils,4.0,1.0,5.0,5.0,4.0,1.0,2025.0,0.8,90,142,122
+HORVW,winter barley,,23,23,23.0,23.0,1.0,1.0,1,EE,1,Northern,4,3PDEST,PGR desiccant,PGR dessicant,1.0,1.0,16.0,14.0,3.0,13.0,2025.0,0.1875,90,174,41
+CYLAV,hazelnuts,,14,13,22.0,19.0,6.0,3.0,6,"CH,EE,FR,IT,LT,SI",3,"Central,Northern,Southern",5,CURCNU,Curculio nucum,hazelnut weevil,6.0,3.0,15.0,15.0,14.0,1.0,2025.0,0.9333333333333333,99,75,87
+CICEN,endive,,10,9,22.0,15.0,5.0,3.0,6,"BE,DE,EE,IT,NL,SI",3,"Central,Northern,Southern",3,APHISP,Aphis sp.,aphids,5.0,2.0,14.0,13.0,14.0,0.0,2025.0,1.0,99,75,112
+BRSOW,kale,,15,15,22.0,22.0,3.0,3.0,3,"EE,SE,SI",2,"Central,Northern",2,PLUTMA,Plutella xylostella,diamond black moth,3.0,3.0,,,,,,,99,114,77
+BRSPK,peking cabbage,,12,12,22.0,14.0,4.0,2.0,3,"CH,DE,SE",2,"Central,Northern",3,EPIXPU,Epitrix pubescens,flea beetle,4.0,1.0,18.0,17.0,18.0,0.0,2025.0,1.0,99,114,89
+BOROF,common borage,,9,9,22.0,19.0,6.0,3.0,3,"EE,ES,SI",3,"Central,Northern,Southern",2,BOTRCI,Botrytis cinerea,grey mould,6.0,3.0,11.0,11.0,11.0,0.0,2025.0,1.0,99,114,112
+MEDSA,alfalfa,,22,21,22.0,22.0,1.0,1.0,2,"EE,FR",2,"Northern,Southern",5,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,18.0,17.0,10.0,8.0,2025.0,0.5555555555555556,99,142,49
+TTLWI,winter triticale,,22,22,22.0,22.0,1.0,1.0,1,EE,1,Northern,3,AVEFA,Avena fatua,wild oat,1.0,1.0,17.0,16.0,7.0,10.0,2025.0,0.4117647058823529,99,174,46
+SAMNI,elderberry,,5,5,21.0,11.0,10.0,6.0,6,"CH,DE,EE,HU,SE,SI",2,"Central,Northern",4,DROSSU,Drosophila suzukii,spotted wing drosophila,10.0,6.0,13.0,13.0,13.0,0.0,2025.0,1.0,106,75,154
+HELAN,sunflower,,19,19,21.0,22.0,2.0,2.0,4,"CH,EE,GB,SK",2,"Central,Northern",4,PYTOGA,Autographa gamma,silver moth,2.0,2.0,19.0,18.0,9.0,10.0,2025.0,0.47368421052631576,106,98,62
+PEBAM,avocado,,14,14,21.0,15.0,4.0,2.0,4,"CY,FR,GR,PT",1,Southern,3,CERTCA,Ceratitis capitata,mediterranean fruit fly,4.0,1.0,6.0,6.0,6.0,0.0,2025.0,1.0,106,98,81
+MANES,cassava,,20,20,20.0,20.0,1.0,1.0,1,SI,1,Central,3,ACRXOC,Acromyrmex octospinosus,ants,1.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,109,174,56
+MARAR,arrowroot,,20,20,20.0,20.0,1.0,1.0,1,SI,1,Central,3,ACRXOC,Acromyrmex octospinosus,ants,1.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,109,174,56
+CORSA,"coriander, common",,16,11,19.0,19.0,5.0,3.0,8,"AT,EE,FR,GB,HU,IT,PT,SI",3,"Central,Northern,Southern",4,CRTEFU,Carterus fulvipes,beetles,5.0,3.0,13.0,11.0,13.0,0.0,2025.0,1.0,111,60,96
+3ORBC,"ornamental broad-leaved trees, shrubs, and climbing plants",,11,11,19.0,16.0,4.0,3.0,7,"AT,BE,EE,HU,NL,SE,SI",2,"Central,Northern",5,SEIRCA,Seiridium cardinale,seiridium canker,4.0,1.0,9.0,3.0,9.0,0.0,2025.0,1.0,111,66,96
+BEAVA,sugar beet,,9,9,18.0,18.0,4.0,4.0,6,"EE,FI,IT,NL,SE,SI",3,"Central,Northern,Southern",3,PEGOHY,Pegomya hyoscyami,flies,4.0,4.0,19.0,18.0,4.0,15.0,2025.0,0.21052631578947367,113,75,112
+ALLAS,shallots,,8,8,18.0,15.0,6.0,6.0,6,"EE,FI,HU,NO,SE,SI",2,"Central,Northern",3,THRITB,Thrips tabaci,onion thrips,6.0,6.0,19.0,16.0,19.0,0.0,2025.0,1.0,113,75,122
+BCTGA,peach palm,,18,18,18.0,18.0,1.0,1.0,1,SI,1,Central,2,ACEIGU,Aceria guerreronis,coconut mite,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,113,174,69
+PLEUOS,oyster mushroom,,3,3,17.0,11.0,11.0,5.0,7,"BE,EE,ES,FR,HU,NL,SI",3,"Central,Northern,Southern",2,MGASHA,Megaselia halterata,mushroom fly,11.0,5.0,8.0,8.0,8.0,0.0,2025.0,1.0,116,66,187
+CICIN,chicory,,9,9,17.0,11.0,4.0,3.0,5,"EE,FR,GR,LT,SI",3,"Central,Northern,Southern",3,1THYSO,Thysanoptera,thrips,4.0,1.0,6.0,4.0,6.0,0.0,2025.0,1.0,116,87,112
+CRYCA,common caraway,,12,9,17.0,12.0,4.0,1.0,4,"AT,FR,HU,LT",3,"Central,Northern,Southern",4,DEPRDA,Depressaria daucella,moth,4.0,1.0,17.0,15.0,16.0,1.0,2025.0,0.9411764705882353,116,98,112
+DOSKA,kaki,,7,7,17.0,11.0,10.0,4.0,4,"ES,IT,PT,SI",2,"Central,Southern",3,PSECOB,Pseudococcus viburni,wooly aphids / mealybugs,10.0,4.0,5.0,5.0,5.0,0.0,2025.0,1.0,116,98,129
+LUPAN,blue lupin,,16,16,17.0,17.0,2.0,2.0,2,"EE,HU",2,"Central,Northern",3,GLOMCI,Glomerella cingulata,anthracnose,2.0,2.0,8.0,8.0,7.0,1.0,2025.0,0.875,116,142,75
+ETQOL,pina palm,,17,17,17.0,17.0,1.0,1.0,1,SI,1,Central,1,ACEIGU,Aceria guerreronis,coconut mite,1.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,116,174,73
+1NARG,Narcissus,,7,7,17.0,7.0,4.0,1.0,1,GB,1,Central,4,DITYDI,Ditylenchus dipsaci,stem and bulb nematode,4.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,116,174,129
+FOEVU,common fennel,,6,6,16.0,15.0,4.0,4.0,9,"AT,CH,EE,FR,HU,IT,NL,PT,SI",3,"Central,Northern,Southern",2,PSILRO,Chamaepsila rosae,carrot fly,4.0,4.0,19.0,15.0,19.0,0.0,2025.0,1.0,123,54,144
+MENPI,peppermint,,7,4,16.0,16.0,4.0,4.0,7,"AT,EE,FR,HU,PT,SE,SI",3,"Central,Northern,Southern",3,MYZUPE,Myzus persicae,green peach aphid,4.0,4.0,8.0,8.0,8.0,0.0,2025.0,1.0,123,66,172
+NNNVV,vegetable plants,,10,10,16.0,10.0,4.0,1.0,2,"FI,NL",2,"Central,Northern",4,MATSS,Matricaria sp.,Chamomille,4.0,1.0,,,,,,,123,142,106
+ROSDM,rose petals,,4,4,16.0,4.0,4.0,1.0,1,CY,1,Southern,3,TETRUR,Tetranychus urticae,two-spotted spider mite,4.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,123,174,172
+ALLSC,chives,,5,5,15.0,15.0,6.0,6.0,9,"AT,CY,EE,FR,GB,PT,SE,SI,SK",3,"Central,Northern,Southern",3,PUCCAL,Puccinia allii,rust,6.0,6.0,16.0,16.0,16.0,0.0,2025.0,1.0,127,54,154
+RHESZ,rhubarb (ornamental species),,15,15,15.0,15.0,1.0,1.0,1,IE,1,Central,1,AMARE,Amaranthus retroflexus,Amaranth,1.0,1.0,,,,,,,127,174,77
+PAQCO,passion fruit,,12,12,15.0,12.0,4.0,1.0,1,FR,1,Southern,3,CERTCA,Ceratitis capitata,mediterranean fruit fly,4.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,127,174,89
+AFEGR,dill,,11,7,14.0,11.0,4.0,1.0,4,"AT,FR,HU,SE",3,"Central,Northern,Southern",3,AMBEL,Ambrosia artemisiifolia,common ragweed,4.0,1.0,19.0,17.0,19.0,0.0,2025.0,1.0,130,98,129
+CICIF,witloof chicory,,7,7,13.0,9.0,9.0,3.0,5,"BE,CH,IT,NL,SI",2,"Central,Southern",3,NAPOCI,Napomyza cichorii,witloof leafminer,9.0,3.0,19.0,12.0,19.0,0.0,2025.0,1.0,131,87,129
+NAAOF,watercress,,9,9,13.0,13.0,2.0,2.0,4,"EE,FR,PT,SI",3,"Central,Northern,Southern",4,RHIZSO,Rhizoctonia solani,damping-off of seedlings,2.0,2.0,11.0,11.0,11.0,0.0,2025.0,1.0,131,98,112
+ARWLA,horseradish,,7,7,13.0,7.0,4.0,1.0,3,"EE,HU,NL",2,"Central,Northern",3,AMBEL,Ambrosia artemisiifolia,common ragweed,4.0,1.0,18.0,18.0,18.0,0.0,2025.0,1.0,131,114,129
+PARCT,turnip-rooted parsley,,4,4,13.0,4.0,4.0,1.0,2,"NO,PT",2,"Northern,Southern",2,POAAN,Poa annua,annual meadow grass,4.0,1.0,13.0,11.0,13.0,0.0,2025.0,1.0,131,142,172
+PAQED,passion fruit,,13,13,13.0,13.0,1.0,1.0,1,PT,1,Southern,3,ALTEAL,Alternaria alternata,Alternaria,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,131,174,87
+3BEEC,beet crops,,7,7,13.0,7.0,4.0,1.0,1,CH,1,Central,2,CHAECO,Chaetocnema concinna,sugarbeet flea beetle,4.0,1.0,1.0,1.0,0.0,1.0,2025.0,0.0,131,174,129
+BRSOR,red cabbage,,4,4,12.0,12.0,5.0,5.0,7,"DK,EE,IE,IT,NO,SE,SI",3,"Central,Northern,Southern",2,PEROPA,Hyaloperonospora parasitica,downy mildew,5.0,5.0,11.0,11.0,11.0,0.0,2025.0,1.0,137,66,172
+SORVU,sorghum,,11,11,12.0,12.0,2.0,2.0,3,"NL,SI,SK",1,Central,2,PYRUNU,Ostrinia nubilalis,European corn borer,2.0,2.0,16.0,15.0,14.0,2.0,2025.0,0.875,137,114,96
+CIAPA,papaya,,10,10,12.0,12.0,2.0,2.0,2,"FR,PT",1,Southern,4,OIDICP,Oidium caricae-papayae,powdery mildew,2.0,2.0,6.0,6.0,6.0,0.0,2025.0,1.0,137,142,106
+3CRGK,Crop groups,grown for vegetative propagation (3VEGED),6,6,12.0,6.0,2.0,1.0,1,DE,1,Central,2,1CECIF,Cecidomyiidae,,2.0,1.0,,,,,,,137,174,144
+OLVEU,olive,,6,6,11.0,8.0,4.0,2.0,5,"CH,FR,IT,PT,SI",2,"Central,Southern",2,PALPUN,Palpita vitrealis,moth,4.0,1.0,7.0,7.0,3.0,4.0,2025.0,0.42857142857142855,141,87,144
+3HSMC,"herbs, spices and medicinal crops",,11,11,11.0,11.0,4.0,1.0,3,"GB,NL,NO",2,"Central,Northern",3,3DICOT,dicotyledonous weeds,dicotyledonous weeds,4.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,141,114,96
+ANHCO,pineapple,,7,7,11.0,8.0,5.0,2.0,2,"FR,PT",1,Southern,5,DIASBR,Diaspis bromeliae,scales,5.0,2.0,4.0,4.0,4.0,0.0,2025.0,1.0,141,142,129
+1CIDG,citrus fruits,,5,5,11.0,5.0,4.0,1.0,2,"FR,PT",1,Southern,1,GEOTCA,Geotrichum candidum,sour rot of citrus,4.0,1.0,,,,,,,141,142,154
+NNNZL,ornamental bulb plants,,7,7,11.0,7.0,4.0,1.0,1,NL,1,Central,5,CYPES,Cyperus esculentus,tiger nut,4.0,1.0,,,,,,,141,174,129
+BUXSE,box,,3,3,10.0,7.0,6.0,3.0,6,"BE,EE,HU,LT,NO,SE",2,"Central,Northern",2,DPHNPE,Cydalima perspectalis,box-tree pyralid,6.0,3.0,5.0,5.0,5.0,0.0,2025.0,1.0,146,75,187
+RIBSS,currants,,7,7,10.0,7.0,4.0,1.0,3,"HU,IT,SE",3,"Central,Northern,Southern",4,ERICA,Erigeron canadensis,horseweed,4.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,146,114,129
+VACMY,bilberry,,7,7,10.0,7.0,4.0,1.0,3,"EE,NL,PT",3,"Central,Northern,Southern",3,DROSSU,Drosophila suzukii,spotted wing drosophila,4.0,1.0,8.0,8.0,8.0,0.0,2025.0,1.0,146,114,129
+CIDSI,orange,,4,4,10.0,4.0,4.0,1.0,3,"CY,ES,PT",1,Southern,4,HEMTLA,Polyphagotarsonemus latus,mites,4.0,1.0,5.0,5.0,1.0,4.0,2025.0,0.2,146,114,172
+3LEGC,legume crops,,7,7,10.0,7.0,4.0,1.0,2,"FR,NL",2,"Central,Southern",2,3DICOT,dicotyledonous weeds,dicotyledonous weeds,4.0,1.0,1.0,1.0,0.0,1.0,2025.0,0.0,146,142,129
+CIDRE,mandarin,,5,5,9.0,6.0,5.0,2.0,4,"ES,FR,PT,SI",2,"Central,Southern",3,ALTEAL,Alternaria alternata,Alternaria,5.0,2.0,5.0,5.0,2.0,3.0,2025.0,0.4,151,98,154
+RAPSL,"radish, chinese",,5,5,9.0,8.0,3.0,3.0,4,"DE,EE,FI,SE",2,"Central,Northern",1,PLUTMA,Plutella xylostella,diamond black moth,3.0,3.0,4.0,4.0,4.0,0.0,2025.0,1.0,151,98,154
+3STFC,stone fruit crops,,4,4,9.0,9.0,3.0,3.0,4,"EE,NL,SE,SI",2,"Central,Northern",2,PSDMSX,Pseudomonas syringae,bacterial canker,3.0,3.0,,,,,,,151,98,172
+HIORH,seabuckthorn,,1,1,9.0,3.0,9.0,3.0,3,"EE,LT,LV",1,Northern,1,RHAGBA,Rhagoletis batava,seabuckthorn fruit fly,9.0,3.0,11.0,11.0,10.0,1.0,2025.0,0.9090909090909091,151,114,243
+ANUCH,cherimoya,,6,6,9.0,6.0,4.0,1.0,1,PT,1,Southern,2,CERTCA,Ceratitis capitata,mediterranean fruit fly,4.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,151,174,144
+SLYMA,holy thistle,,5,5,9.0,5.0,3.0,1.0,1,AT,1,Central,2,GALAP,Galium aparine,cleavers,3.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,151,174,154
+SALOF,"sage, common",,6,5,8.0,8.0,3.0,3.0,4,"CY,EE,FR,SI",3,"Central,Northern,Southern",3,ERYSBI,Golovinomyces biocellatus,powdery mildew,3.0,3.0,14.0,14.0,14.0,0.0,2025.0,1.0,157,98,154
+NNNBS,forest nursery seedlings conifers,,2,2,8.0,5.0,6.0,3.0,3,"EE,NO,SE",1,Northern,2,MHTPO,Marchantia polymorpha,moss/liverwort,6.0,3.0,,,,,,,157,114,212
+BEAVC,fodder beet,grown for seed for propagation (3SEEDD),5,5,8.0,5.0,4.0,1.0,2,"FR,NO",2,"Northern,Southern",3,MYZUPE,Myzus persicae,green peach aphid,4.0,1.0,18.0,17.0,15.0,3.0,2025.0,0.8333333333333334,157,142,154
+3ARAC,arable crops,,8,8,8.0,8.0,1.0,1.0,1,NL,1,Central,4,AGRILI,Agriotes lineatus,wireworm,1.0,1.0,9.0,7.0,6.0,3.0,2025.0,0.6666666666666666,157,174,122
+3GRAC,grass crops,,8,8,8.0,8.0,1.0,1.0,1,FR,1,Southern,3,3MNCOT,monocotyledonous weeds,monocotyledonous weeds,1.0,1.0,5.0,4.0,3.0,2.0,2025.0,0.6,157,174,122
+CXSES,dasheen,,8,8,8.0,8.0,1.0,1.0,1,SI,1,Central,2,ALEDDI,Aleurodicus dispersus,whiteflies,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,157,174,122
+SAXVI,osier willow,,8,8,8.0,8.0,1.0,1.0,1,EE,1,Northern,2,CRYPLA,Cryptorhynchus lapathi,poplar and willow borer,1.0,1.0,5.0,5.0,5.0,0.0,2025.0,1.0,157,174,122
+DIPTE,perennial wallrocket,,5,5,8.0,5.0,4.0,1.0,1,PT,1,Southern,2,PYTHSP,Pythium sp.,Pythium,4.0,1.0,6.0,6.0,6.0,0.0,2025.0,1.0,157,174,154
+PIUSI,norway fir,,2,2,8.0,2.0,4.0,1.0,1,FI,1,Northern,2,CLETGL,Clethrionomys glareolus,bank vole,4.0,1.0,4.0,4.0,3.0,1.0,2025.0,0.75,157,174,212
+TRFPR,red clover,grown for seed for propagation (3SEEDD),2,2,8.0,2.0,4.0,1.0,1,NO,1,Northern,2,MATIN,Tripleurospermum inodorum,scentless false mayweed,4.0,1.0,13.0,12.0,11.0,2.0,2025.0,0.8461538461538461,157,174,212
+3LEAC,leafy vegetable crops (excluding brassica),,5,5,7.0,8.0,3.0,4.0,4,"BE,DE,EE,NL",2,"Central,Northern",2,POAAN,Poa annua,annual meadow grass,3.0,4.0,,,,,,,167,98,154
+NNNVF,fruit and vegetable plants,,3,3,7.0,8.0,4.0,4.0,4,"EE,FI,NL,SE",2,"Central,Northern",2,MICRAR,Microtus arvalis,common vole,4.0,4.0,,,,,,,167,98,187
+RUBSS,Rubus sp.,,1,1,7.0,3.0,7.0,3.0,3,"DE,EE,SE",2,"Central,Northern",1,DROSSU,Drosophila suzukii,spotted wing drosophila,7.0,3.0,,,,,,,167,114,243
+ROSSS,Rosa sp.,,6,6,7.0,7.0,2.0,2.0,2,"FR,GR",1,Southern,3,PSPESR,Peronospora sparsa,downy mildew,2.0,2.0,12.0,11.0,12.0,0.0,2025.0,1.0,167,142,144
+LAVAN,common lavender,,3,3,7.0,4.0,5.0,2.0,2,"FR,SI",2,"Central,Southern",2,HYAEOB,Hyalesthes obsoletus,leafhoppers,5.0,2.0,5.0,5.0,5.0,0.0,2025.0,1.0,167,142,187
+3LFBC,leafy brassica crops,,3,3,6.0,3.0,4.0,1.0,3,"FR,GB,NL",2,"Central,Southern",2,DEROAG,Deroceras agreste,slug,4.0,1.0,,,,,,,172,114,187
+EIOJA,loquat,,3,3,6.0,3.0,4.0,1.0,3,"CY,GR,PT",1,Southern,2,GYMNJU,Gymnosporangium juniperinum,rust,4.0,1.0,5.0,5.0,5.0,0.0,2025.0,1.0,172,114,187
+NNNZW,turf,,6,6,6.0,6.0,1.0,1.0,2,"NL,PT",2,"Central,Southern",3,1SCARF,Scarabaeidae,grubs,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,172,142,144
+3PLUC,plum crops,,7,7,6.0,7.0,4.0,1.0,1,GB,1,Central,4,TRANDI,Tranzschelia discolor,rust,4.0,1.0,,,,,,,172,174,129
+BRSSS,leafy brassicas,,6,6,6.0,6.0,1.0,1.0,1,FR,1,Southern,2,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,,,,,,,172,174,144
+CMJSP,cotton,,6,6,6.0,6.0,1.0,1.0,1,SI,1,Central,2,AGRYVA,Agrypnus variabilis,beetles,1.0,1.0,,,,,,,172,174,144
+PRISS,Primula sp.,,6,6,6.0,6.0,1.0,1.0,1,AT,1,Central,3,1GERG,Geranium,geranium,1.0,1.0,5.0,5.0,5.0,0.0,2025.0,1.0,172,174,144
+GGGGG,grasses,grown for seed for propagation (3SEEDD),3,3,6.0,3.0,4.0,1.0,1,NL,1,Central,3,PUCCGR,Puccinia graminis,black stem rust,4.0,1.0,,,,,,,172,174,187
+LOLPE,perennial ryegrass,,3,3,6.0,3.0,4.0,1.0,1,NL,1,Central,2,POAAN,Poa annua,annual meadow grass,4.0,1.0,4.0,3.0,3.0,1.0,2025.0,0.75,172,174,187
+3CERC,cereal crops,,1,1,6.0,1.0,6.0,1.0,1,NL,1,Central,1,ALOMY,Alopecurus myosuroides,blackgrass,6.0,1.0,1.0,1.0,0.0,1.0,2025.0,0.0,172,174,243
+ATIAR,baby kiwi,,5,5,5.0,5.0,1.0,1.0,3,"CH,FR,SI",2,"Central,Southern",2,DROSSU,Drosophila suzukii,spotted wing drosophila,1.0,1.0,7.0,7.0,7.0,0.0,2025.0,1.0,182,114,154
+HYPPE,common st. john's wort,,4,3,5.0,5.0,2.0,2.0,3,"AT,EE,FR",3,"Central,Northern,Southern",2,GAETE,Galeopsis tetrahit,hemp nettle,2.0,2.0,3.0,3.0,3.0,0.0,2025.0,1.0,182,114,187
+PANMI,common millet,,3,3,5.0,5.0,3.0,3.0,3,"EE,SI,SK",2,"Central,Northern",2,FUSAOX,Fusarium oxysporum,basal rot,3.0,3.0,14.0,14.0,14.0,0.0,2025.0,1.0,182,114,187
+CIDLI,lemon,,5,5,5.0,5.0,1.0,1.0,2,"PT,SI",2,"Central,Southern",3,COCCPS,Coccus pseudomagnoliarum,gray citrus scale,1.0,1.0,5.0,5.0,2.0,3.0,2025.0,0.4,182,142,154
+PSIGU,guava,,4,4,5.0,5.0,2.0,2.0,2,"FR,PT",1,Southern,3,CERTCA,Ceratitis capitata,mediterranean fruit fly,2.0,2.0,4.0,4.0,4.0,0.0,2025.0,1.0,182,142,172
+BRSOP,smoothleaf kale,,5,5,5.0,5.0,1.0,1.0,1,IT,1,Southern,1,1INSEC,Insecta,Insects,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,182,174,154
+ETQED,palm hearts,,5,5,5.0,5.0,1.0,1.0,1,FR,1,Southern,3,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,182,174,154
+PHSAU,mung bean,,5,5,5.0,5.0,1.0,1.0,1,EE,1,Northern,3,FRANOC,Frankliniella occidentalis,western flower thrips,1.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,182,174,154
+1PINF,Pinaceae,,2,2,5.0,2.0,4.0,1.0,1,FR,1,Southern,2,HYLOSP,Hylobius sp.,Hylobius,4.0,1.0,,,,,,,182,174,212
+FESPR,meadow fescue,grown for seed for propagation (3SEEDD),2,2,5.0,2.0,4.0,1.0,1,NO,1,Northern,1,POATR,Poa trivialis,rough meadowgrass,4.0,1.0,6.0,6.0,6.0,0.0,2025.0,1.0,182,174,212
+LENCU,lentils,,2,2,5.0,2.0,4.0,1.0,1,FR,1,Southern,2,3DICOT,dicotyledonous weeds,dicotyledonous weeds,4.0,1.0,20.0,18.0,20.0,0.0,2025.0,1.0,182,174,212
+PHLPR,thymothy,grown for seed for propagation (3SEEDD),2,2,5.0,2.0,4.0,1.0,1,NO,1,Northern,1,POATR,Poa trivialis,rough meadowgrass,4.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,182,174,212
+YPFLG,forest nursery,,2,2,5.0,2.0,4.0,1.0,1,NL,1,Central,1,3DICOT,dicotyledonous weeds,dicotyledonous weeds,4.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,182,174,212
+ABOPR,chokeberry,,3,3,4.0,4.0,2.0,2.0,3,"CH,SE,SI",2,"Central,Northern",2,PHYTCC,Phytophthora cactorum,Phytophtera,2.0,2.0,3.0,3.0,3.0,0.0,2025.0,1.0,195,114,187
+PRNDS,mirabelle,,1,1,4.0,3.0,4.0,3.0,3,"DE,EE,SI",2,"Central,Northern",1,DROSSU,Drosophila suzukii,spotted wing drosophila,4.0,3.0,5.0,5.0,5.0,0.0,2025.0,1.0,195,114,243
+CNISA,hemp,,4,4,4.0,4.0,1.0,1.0,2,"FI,FR",2,"Northern,Southern",3,SCLESC,Sclerotinia sclerotiorum,white mould,1.0,1.0,20.0,19.0,20.0,0.0,2025.0,1.0,195,142,172
+CYDOB,quince,,3,3,4.0,4.0,2.0,2.0,2,"CH,PT",2,"Central,Southern",2,CERTCA,Ceratitis capitata,mediterranean fruit fly,2.0,2.0,16.0,15.0,16.0,0.0,2025.0,1.0,195,142,187
+MATCH,wild chamomile,,4,3,4.0,4.0,1.0,1.0,2,"AT,FR",2,"Central,Southern",1,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,9.0,9.0,9.0,0.0,2025.0,1.0,195,142,187
+3VBRC,Vegetable brassica crops,,10,10,4.0,10.0,4.0,1.0,1,GB,1,Central,3,3ANDIT,annual dicotyledonous weeds,annual broadleaf weed,4.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,195,174,106
+CICIS,chicory,,5,5,4.0,5.0,1.0,1.0,1,NL,1,Central,2,1SCARF,Scarabaeidae,grubs,1.0,1.0,11.0,10.0,11.0,0.0,2025.0,1.0,195,174,154
+3WHEC,wheat crops,,4,4,4.0,4.0,1.0,1.0,1,CH,1,Central,1,AGRILI,Agriotes lineatus,wireworm,1.0,1.0,,,,,,,195,174,172
+DINCA,carnation,,4,4,4.0,4.0,1.0,1.0,1,GR,1,Southern,1,ALTEDI,Alternaria dianthi,blight of carnation,1.0,1.0,7.0,7.0,7.0,0.0,2025.0,1.0,195,174,172
+PRNPN,nectarine,,4,4,4.0,4.0,1.0,1.0,1,AT,1,Central,1,ANTHTU,Anthonomus bituberculatus,,1.0,1.0,8.0,8.0,8.0,0.0,2025.0,1.0,195,174,172
+RAPSR,small radish,,4,4,4.0,5.0,2.0,2.0,1,NL,1,Central,2,RHIZSO,Rhizoctonia solani,damping-off of seedlings,2.0,2.0,19.0,18.0,19.0,0.0,2025.0,1.0,195,174,172
+TRZDI,emmer wheat,,4,4,4.0,4.0,1.0,1.0,1,AT,1,Central,2,1ARFG,Arctium,burdock,1.0,1.0,14.0,8.0,12.0,2.0,2025.0,0.8571428571428571,195,174,172
+TRZMO,one-grained wheat,,4,4,4.0,4.0,1.0,1.0,1,AT,1,Central,2,1ARFG,Arctium,burdock,1.0,1.0,16.0,9.0,14.0,2.0,2025.0,0.875,195,174,172
+1GLAG,Gladiolus,,1,1,4.0,1.0,4.0,1.0,1,GB,1,Central,1,FRANOC,Frankliniella occidentalis,western flower thrips,4.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,195,174,243
+3SMFC,small fruit crops,,1,1,4.0,1.0,4.0,1.0,1,BE,1,Central,1,POAAN,Poa annua,annual meadow grass,4.0,1.0,,,,,,,195,174,243
+ABILA,subalpine fir,,1,1,4.0,1.0,4.0,1.0,1,NO,1,Northern,1,EPICT,Epilobium ciliatum,american willowherb,4.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,195,174,243
+CEQSI,carob,,1,1,4.0,1.0,4.0,1.0,1,CY,1,Southern,1,MYELCE,Apomyelois ceratoniae,carob moth,4.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,195,174,243
+CNKMA,lily of the valley,,1,1,4.0,1.0,4.0,1.0,1,NL,1,Central,1,PLAMV0,Potexvirus marmorplantagonis,Plantago asiatica mosaic virus,4.0,1.0,5.0,5.0,5.0,0.0,2025.0,1.0,195,174,243
+CVOSA,saffron crocus,,1,1,4.0,1.0,4.0,1.0,1,GR,1,Southern,1,HLCBBR,Helicobasidium brebissonii,root rot of asparagus,4.0,1.0,7.0,7.0,7.0,0.0,2025.0,1.0,195,174,243
+DAUCA,wild carrot,,1,1,4.0,1.0,4.0,1.0,1,PT,1,Southern,1,1PSILF,Psilidae,psilidae,4.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,195,174,243
+DOSVI,American persimmon,,1,1,4.0,1.0,4.0,1.0,1,ES,1,Southern,1,MYCONA,Plurivorosphaerella nawae,persimmon foliar spot,4.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,195,174,243
+EUCGL,Eucalyptus globulus,,1,1,4.0,1.0,4.0,1.0,1,PT,1,Southern,1,GONPSC,Gonipterus scutellatus species complex,eucalyptus weevil,4.0,1.0,,,,,,,195,174,243
+FAUSY,european beech,,1,1,4.0,1.0,4.0,1.0,1,DK,1,Northern,1,PHYAFA,Phyllaphis fagi,aphids,4.0,1.0,5.0,5.0,4.0,1.0,2025.0,0.8,195,174,243
+IRISS,iris,,1,1,4.0,1.0,4.0,1.0,1,NL,1,Central,1,ERWICA,Pectobacterium carotovorum sensu lato,bacteria,4.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,195,174,243
+LILSS,lily sp.,,1,1,4.0,1.0,4.0,1.0,1,NL,1,Central,1,PRATPE,Pratylenchus penetrans,northern root-lesion nematode,4.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,195,174,243
+LUPAL,white lupin,,1,1,4.0,1.0,4.0,1.0,1,HU,1,Central,1,AMBEL,Ambrosia artemisiifolia,common ragweed,4.0,1.0,11.0,11.0,11.0,0.0,2025.0,1.0,195,174,243
+NARSS,narcissus sp.,,1,1,4.0,1.0,4.0,1.0,1,NL,1,Central,1,APLOST,Aphelenchoides subtenuis,narcissus bulb and leaf nematode,4.0,1.0,5.0,5.0,5.0,0.0,2025.0,1.0,195,174,243
+OPUFI,barbary fig,,1,1,4.0,1.0,4.0,1.0,1,CY,1,Southern,1,DACLOP,Dactylopius opuntiae,Dactylopius opuntiae,4.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,195,174,243
+PHCTA,phacelia,,1,1,4.0,1.0,4.0,1.0,1,HU,1,Central,1,CHEAL,Chenopodium album,"fat-hen, white goosefoot",4.0,1.0,10.0,10.0,10.0,0.0,2025.0,1.0,195,174,243
+PIALE,mastic tree,,1,1,4.0,1.0,4.0,1.0,1,GR,1,Southern,1,PYTHSP,Pythium sp.,Pythium,4.0,1.0,4.0,4.0,3.0,1.0,2025.0,0.75,195,174,243
+PIUPN,pine nut,,1,1,4.0,1.0,4.0,1.0,1,PT,1,Southern,1,LEPLOC,Leptoglossus occidentalis,Western conifer seed bug,4.0,1.0,4.0,4.0,3.0,1.0,2025.0,0.75,195,174,243
+SAXSS,salix sp.,,1,1,4.0,1.0,4.0,1.0,1,NL,1,Central,1,THEAPM,Thecabius populi-monilis,bead-like cottonwood gall aphid,4.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,195,174,243
+SVARE,stevia plant,,1,1,4.0,1.0,4.0,1.0,1,GR,1,Southern,1,SEPTST,Septoria steviae,Septoria steviae,4.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,195,174,243
+TEATE,New Zealand spinach,,1,1,4.0,1.0,4.0,1.0,1,FI,1,Northern,1,PHYESP,Phyllotreta sp.,flea beetles,4.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,195,174,243
+TROPS,salsify,,1,1,4.0,1.0,4.0,1.0,1,FR,1,Southern,1,3DICOT,dicotyledonous weeds,dicotyledonous weeds,4.0,1.0,12.0,12.0,12.0,0.0,2025.0,1.0,195,174,243
+BRSRO,turnip rape,,2,2,3.0,3.0,2.0,2.0,3,"EE,NL,SE",2,"Central,Northern",1,MELIAE,Brassicogethes aeneus,pollen beetle,2.0,2.0,8.0,8.0,8.0,0.0,2025.0,1.0,230,114,212
+1FUNGK,fungi,,3,3,3.0,3.0,1.0,1.0,2,"FR,NL",2,"Central,Southern",3,1TRCDG,Trichoderma,Trichoderma,1.0,1.0,,,,,,,230,142,187
+LENTED,shiitake,,3,3,3.0,3.0,1.0,1.0,2,"ES,FR",1,Southern,2,DACYDE,Hypomyces rosellus,cobweb,1.0,1.0,6.0,6.0,6.0,0.0,2025.0,1.0,230,142,187
+1GEBG,gerbera,,3,3,3.0,3.0,1.0,1.0,1,GR,1,Southern,1,BOTRCI,Botrytis cinerea,grey mould,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,230,174,187
+ANUMU,soursop,,3,3,3.0,3.0,1.0,1.0,1,FR,1,Southern,2,CERTRO,Ceratitis rosa,leaf miners,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,230,174,187
+FOEVD,sweet fennel,,3,3,3.0,3.0,1.0,1.0,1,IT,1,Southern,1,SEPTSP,Septoria sp.,,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,230,174,187
+GLACO,common gladiolus,,3,3,3.0,3.0,1.0,1.0,1,GR,1,Southern,1,FUSAOX,Fusarium oxysporum,basal rot,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,230,174,187
+HELTU,jerusalem artichoke,,3,3,3.0,3.0,1.0,1.0,1,NO,1,Northern,1,1BOTTG,Botryotinia (rejected name),botryotinia,1.0,1.0,17.0,17.0,17.0,0.0,2025.0,1.0,230,174,187
+LEPSA,garden cress,,3,3,3.0,3.0,1.0,1.0,1,FR,1,Southern,2,HYLERA,Delia radicum,cabbage root fly,1.0,1.0,15.0,15.0,15.0,0.0,2025.0,1.0,230,174,187
+SEGIN,sesame,,3,3,3.0,3.0,1.0,1.0,1,SI,1,Central,3,AGRBTU,Agrobacterium tumefaciens,crown gall,1.0,1.0,11.0,10.0,11.0,0.0,2025.0,1.0,230,174,187
+GIKBI,ginkgo,,1,1,3.0,1.0,3.0,1.0,1,AT,1,Central,1,EQUAR,Equisetum arvense,field horsetail,3.0,1.0,4.0,4.0,3.0,1.0,2025.0,0.75,230,174,243
+BEAVX,beet,,3,3,2.0,3.0,1.0,1.0,2,"IT,NO",2,"Northern,Southern",2,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,5.0,4.0,1.0,4.0,2025.0,0.2,241,142,187
+CUUHY,fruiting vegetables (cucurbits),,3,3,2.0,3.0,1.0,1.0,2,"DE,SE",2,"Central,Northern",2,FUSAOX,Fusarium oxysporum,basal rot,1.0,1.0,5.0,5.0,5.0,0.0,2025.0,1.0,241,142,187
+1TULG,Tulipa,,2,2,2.0,2.0,1.0,1.0,2,"GB,GR",2,"Central,Southern",1,BOTRCI,Botrytis cinerea,grey mould,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,241,142,212
+SACOF,common sugarcane,,2,2,2.0,2.0,1.0,1.0,2,"FR,PT",1,Southern,1,CHIOTE,Aulacaspis tegalensis,scales,1.0,1.0,5.0,5.0,4.0,1.0,2025.0,0.8,241,142,212
+ORIVU,wild majoram,,2,1,2.0,2.0,1.0,1.0,2,"CY,FR",1,Southern,1,MYZUPE,Myzus persicae,green peach aphid,1.0,1.0,9.0,9.0,9.0,0.0,2025.0,1.0,241,142,243
+RUBFC,red blackberry (created!),,1,1,2.0,2.0,2.0,2.0,2,"SE,SI",2,"Central,Northern",1,PHRAVI,Phragmidium violaceum,rust,2.0,2.0,,,,,,,241,142,243
+SCVHI,black salsify,,1,1,2.0,2.0,2.0,2.0,2,"EE,SE",1,Northern,1,ERYSCI,Golovinomyces cichoracearum,powdery mildew,2.0,2.0,13.0,13.0,13.0,0.0,2025.0,1.0,241,142,243
+STIHO,summer savory,,2,1,2.0,2.0,1.0,1.0,2,"FR,NO",2,"Northern,Southern",1,CHEAL,Chenopodium album,"fat-hen, white goosefoot",1.0,1.0,7.0,7.0,7.0,0.0,2025.0,1.0,241,142,243
+HYAOR,hyacinth,,4,4,2.0,4.0,1.0,1.0,1,NL,1,Central,3,ERWICA,Pectobacterium carotovorum sensu lato,bacteria,1.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,241,174,172
+1CRUF,Brassicaceae,grown for seed for propagation (3SEEDD),2,2,2.0,2.0,1.0,1.0,1,NL,1,Central,1,ALTESP,Alternaria sp.,blights,1.0,1.0,,,,,,,241,174,212
+3AMGC,amenity grassland,,2,2,2.0,2.0,1.0,1.0,1,FR,1,Southern,2,3MNCOT,monocotyledonous weeds,monocotyledonous weeds,1.0,1.0,11.0,7.0,10.0,1.0,2025.0,0.9090909090909091,241,174,212
+3SPIC,spice crops,,2,2,2.0,2.0,1.0,1.0,1,FR,1,Southern,2,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,241,174,212
+ALLAM,wild leek,,2,2,2.0,2.0,1.0,1.0,1,FR,1,Southern,2,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,241,174,212
+ARHHY,peanuts,,2,2,2.0,2.0,1.0,1.0,1,SI,1,Central,2,APHICR,Aphis craccivora,aphids,1.0,1.0,8.0,8.0,8.0,0.0,2025.0,1.0,241,174,212
+ASPSS,asparagus,,2,2,2.0,2.0,1.0,1.0,1,NL,1,Central,2,PRATPE,Pratylenchus penetrans,northern root-lesion nematode,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,241,174,212
+BEGKH,hybrid tuberous begonia,,2,2,2.0,2.0,1.0,1.0,1,BE,1,Central,2,PRATPE,Pratylenchus penetrans,northern root-lesion nematode,1.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,241,174,212
+CFYBI,siam lily,,2,2,2.0,2.0,1.0,1.0,1,EE,1,Northern,2,ERYSGR,Blumeria graminis,powdery mildew,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,241,174,212
+CICEC,winter endive,,2,2,2.0,2.0,1.0,1.0,1,IT,1,Southern,1,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,5.0,5.0,5.0,0.0,2025.0,1.0,241,174,212
+GYPPA,tall gypsophila,,2,2,2.0,2.0,1.0,1.0,1,GR,1,Southern,1,BOTRCI,Botrytis cinerea,grey mould,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,241,174,212
+ISATI,dyer's woad,,2,2,2.0,2.0,1.0,1.0,1,FI,1,Northern,1,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,241,174,212
+LIHCH,litchi,,2,2,2.0,2.0,1.0,1.0,1,FR,1,Southern,1,CERTRO,Ceratitis rosa,leaf miners,1.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,241,174,212
+LUPSS,Lupinus sp.,,2,2,2.0,2.0,1.0,1.0,1,FI,1,Northern,1,3DICOT,dicotyledonous weeds,dicotyledonous weeds,1.0,1.0,16.0,13.0,16.0,0.0,2025.0,1.0,241,174,212
+PHXCA,canary palm,,2,2,2.0,2.0,1.0,1.0,1,GR,1,Southern,1,PAYSAR,Paysandisia archon,Paysandisia archon,1.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,241,174,212
+QUESU,cork oak,,2,2,2.0,2.0,1.0,1.0,1,PT,1,Southern,1,CORUFL,Coraebus fasciatus,,1.0,1.0,5.0,5.0,3.0,2.0,2025.0,0.6,241,174,212
+RHOSI,sim's azalea,,2,2,2.0,2.0,1.0,1.0,1,BE,1,Central,2,GRACAZ,Caloptilia azaleella,azalea leaf miner,1.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,241,174,212
+SEHED,chayote,,2,2,2.0,2.0,1.0,1.0,1,SI,1,Central,1,PSPECU,Pseudoperonospora cubensis,downy mildew,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,241,174,212
+VIGSQ,asparagus bean,,2,2,2.0,2.0,1.0,1.0,1,EE,1,Northern,1,HELIAR,Helicoverpa armigera,bollworm,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,241,174,212
+ABINO,nordmann fir,,6,6,1.0,6.0,1.0,1.0,2,"GB,NO",2,"Central,Northern",3,EPICT,Epilobium ciliatum,american willowherb,1.0,1.0,5.0,5.0,4.0,1.0,2025.0,0.8,268,142,144
+1ASPG,Asparagus,,5,5,1.0,5.0,1.0,1.0,1,GB,1,Central,2,3PEDIT,perennial dicotyledonous weeds,perennial dicotyledonous weeds,1.0,1.0,,,,,,,268,174,154
+1AMYG,amaryllis,,1,1,1.0,1.0,1.0,1.0,1,BE,1,Central,1,TARSPA,Phytonemus pallidus,strawberry mite,1.0,1.0,,,,,,,268,174,243
+1BUXG,buxus,,1,1,1.0,1.0,1.0,1.0,1,FR,1,Southern,1,CYLDBU,Calonectria pseudonaviculata,canker,1.0,1.0,1.0,1.0,0.0,1.0,2025.0,0.0,268,174,243
+1DAHG,dahlia,,1,1,1.0,1.0,1.0,1.0,1,GR,1,Southern,1,AGRBTU,Agrobacterium tumefaciens,crown gall,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,268,174,243
+1GRAF,grasses,,1,1,1.0,1.0,1.0,1.0,1,FR,1,Southern,1,PSEDUN,Mythimna unipuncta,true armyworm,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,268,174,243
+1HBEG,hebe,,1,1,1.0,1.0,1.0,1.0,1,BE,1,Central,1,FUSAOX,Fusarium oxysporum,basal rot,1.0,1.0,2.0,2.0,2.0,0.0,2023.0,1.0,268,174,243
+1HYPG,Hypericum,,1,1,1.0,1.0,1.0,1.0,1,CY,1,Southern,1,CRYSAM,Chrysolina americana,rosemary leaf beetle,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,268,174,243
+1ROSG,Rosa,,1,1,1.0,1.0,1.0,1.0,1,BE,1,Central,1,SPHRPA,Podosphaera pannosa,powdery mildew,1.0,1.0,2.0,2.0,1.0,1.0,2025.0,0.5,268,174,243
+2WOOP,,Nursery stock plants,1,1,1.0,1.0,1.0,1.0,1,SE,1,Northern,1,1APHIF,Aphididae,aphid,1.0,1.0,,,,,,,268,174,243
+3BARC,barley crops,,1,1,1.0,1.0,1.0,1.0,1,CH,1,Central,1,AGRILI,Agriotes lineatus,wireworm,1.0,1.0,1.0,1.0,0.0,1.0,2025.0,0.0,268,174,243
+3FBRC,flowerhead brassica crops,,1,1,1.0,1.0,1.0,1.0,1,NL,1,Central,1,HYLERA,Delia radicum,cabbage root fly,1.0,1.0,,,,,,,268,174,243
+3OATC,oat crops,,1,1,1.0,1.0,1.0,1.0,1,CH,1,Central,1,AGRILI,Agriotes lineatus,wireworm,1.0,1.0,1.0,1.0,0.0,1.0,2025.0,0.0,268,174,243
+3RYEC,rye crops,,1,1,1.0,1.0,1.0,1.0,1,CH,1,Central,1,AGRILI,Agriotes lineatus,wireworm,1.0,1.0,2.0,2.0,1.0,1.0,2025.0,0.5,268,174,243
+3TRIC,triticale crops,,1,1,1.0,1.0,1.0,1.0,1,CH,1,Central,1,AGRILI,Agriotes lineatus,wireworm,1.0,1.0,4.0,2.0,3.0,1.0,2025.0,0.75,268,174,243
+BEGEH,winter-flowering begonia,,1,1,1.0,1.0,1.0,1.0,1,BE,1,Central,1,FUSAFO,Fusarium foetens,fusarium wilt,1.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,268,174,243
+CAUTI,safflower,,1,1,1.0,1.0,1.0,1.0,1,SI,1,Central,1,NYSIVI,Nysius vinitor,bugs,1.0,1.0,12.0,12.0,12.0,0.0,2025.0,1.0,268,174,243
+CHYHO,chrysanthemum,,1,1,1.0,1.0,1.0,1.0,1,NL,1,Central,1,VERTSP,Verticillium sp.,Verticillium wilt,1.0,1.0,7.0,7.0,7.0,0.0,2025.0,1.0,268,174,243
+CIDAF,lime,,1,1,1.0,1.0,1.0,1.0,1,PT,1,Southern,1,GEOTCA,Geotrichum candidum,sour rot of citrus,1.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,268,174,243
+CRYSS,carum sp.,,1,1,1.0,1.0,1.0,1.0,1,EE,1,Northern,1,CIRAR,Cirsium arvense,creeping thistle,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,268,174,243
+ERXFO,false coriander,,1,1,1.0,1.0,1.0,1.0,1,SI,1,Central,1,HALCBR,Halticus bractatus,garden fleahopper,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,268,174,243
+EUEUN,pitanga,,1,1,1.0,1.0,1.0,1.0,1,PT,1,Southern,1,CERTCA,Ceratitis capitata,mediterranean fruit fly,1.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,268,174,243
+FESAR,reed fescue,,1,1,1.0,1.0,1.0,1.0,1,EE,1,Northern,1,TRZAX,Triticum aestivum subsp. aestivum,soft wheat,1.0,1.0,6.0,6.0,6.0,0.0,2025.0,1.0,268,174,243
+FIUBE,ficus tree,,1,1,1.0,1.0,1.0,1.0,1,BE,1,Central,1,PSECCI,Planococcus citri,mealybug,1.0,1.0,5.0,5.0,4.0,1.0,2025.0,0.8,268,174,243
+GLASS,gladiolus sp.,,1,1,1.0,1.0,1.0,1.0,1,NL,1,Central,1,TAETSI,Thrips simplex,thrips,1.0,1.0,5.0,5.0,5.0,0.0,2025.0,1.0,268,174,243
+IPABA,garden balsam,,1,1,1.0,1.0,1.0,1.0,1,SE,1,Northern,1,PLASOB,Plasmopara obducens,downy mildew,1.0,1.0,5.0,5.0,5.0,0.0,2025.0,1.0,268,174,243
+LIIVU,sea lavender,,1,1,1.0,1.0,1.0,1.0,1,NL,1,Central,1,CHEAL,Chenopodium album,"fat-hen, white goosefoot",1.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,268,174,243
+LONCO,blue honeysuckle,,1,1,1.0,1.0,1.0,1.0,1,FI,1,Northern,1,1ERYSG,Erysiphe,,1.0,1.0,4.0,4.0,4.0,0.0,2025.0,1.0,268,174,243
+MORAL,white mulberry,,1,1,1.0,1.0,1.0,1.0,1,SI,1,Central,1,PSEAPE,Pseudaulacaspis pentagona,scales,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,268,174,243
+MUSAR,armenian grape hyacinth,,1,1,1.0,1.0,1.0,1.0,1,NL,1,Central,1,ERWICA,Pectobacterium carotovorum sensu lato,bacteria,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,268,174,243
+NNNLK,clover plants,grown for seed for propagation (3SEEDD),1,1,1.0,1.0,1.0,1.0,1,NO,1,Northern,1,SITNLI,Sitona lineatus,weevils,1.0,1.0,,,,,,,268,174,243
+PAVSS,parsnip,,1,1,1.0,1.0,1.0,1.0,1,SE,1,Northern,1,PHOMCM,Calophoma complanata,Phoma,1.0,1.0,,,,,,,268,174,243
+PHSSS,Phaseolus sp.,,1,1,1.0,1.0,1.0,1.0,1,NL,1,Central,1,APHISP,Aphis sp.,aphids,1.0,1.0,8.0,6.0,7.0,1.0,2025.0,0.875,268,174,243
+PLEUEY,king oyster,,1,1,1.0,1.0,1.0,1.0,1,ES,1,Southern,1,PSDMSP,Pseudomonas sp.,blights,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,268,174,243
+RMSOF,"rosemary, garden",,1,1,1.0,1.0,1.0,1.0,1,CY,1,Southern,1,CRYSAM,Chrysolina americana,rosemary leaf beetle,1.0,1.0,13.0,13.0,13.0,0.0,2025.0,1.0,268,174,243
+SAXEL,Salix eleagnos,,1,1,1.0,1.0,1.0,1.0,1,CY,1,Southern,1,CRYSAM,Chrysolina americana,rosemary leaf beetle,1.0,1.0,3.0,3.0,3.0,0.0,2025.0,1.0,268,174,243
+TRFRE,white clover,grown for seed for propagation (3SEEDD),1,1,1.0,1.0,1.0,1.0,1,NO,1,Northern,1,3PDEST,PGR desiccant,PGR dessicant,1.0,1.0,7.0,6.0,6.0,1.0,2025.0,0.8571428571428571,268,174,243
+TULSS,Tulipa sp.,,1,1,1.0,1.0,1.0,1.0,1,NL,1,Central,1,TVX000,Potexvirus ecstulipae,tulip virus x,1.0,1.0,6.0,6.0,6.0,0.0,2025.0,1.0,268,174,243
+ZEAME,popcorn,,1,1,1.0,1.0,1.0,1.0,1,SI,1,Central,1,SETOTU,Exserohilum turcicum,nothern leaf blight,1.0,1.0,2.0,2.0,2.0,0.0,2025.0,1.0,268,174,243
+ZIZAQ,American wild rice,,1,1,1.0,1.0,1.0,1.0,1,HU,1,Central,1,COCHMI,Bipolaris oryzae,,1.0,1.0,1.0,1.0,1.0,0.0,2025.0,1.0,268,174,243
+no code,turf grasses,,1,1,1.0,1.0,1.0,1.0,1,SE,1,Northern,1,SENVU,Senecio vulgaris,common groundsel,1.0,1.0,,,,,,,268,174,243
+1BRSG,Brassica,,3,3,0.0,4.0,0.0,2.0,2,"GB,NO",2,"Central,Northern",1,SCATFL,Scaptomyza flava,leaf miners,0.0,2.0,1.0,1.0,1.0,0.0,2025.0,1.0,309,142,187
+RHERH,rhubarb,,5,5,0.0,5.0,0.0,1.0,1,GB,1,Central,3,DEROAG,Deroceras agreste,slug,0.0,1.0,17.0,17.0,17.0,0.0,2025.0,1.0,309,174,154
+GLAHY,,,2,2,0.0,2.0,0.0,1.0,1,NL,1,Central,1,TAETSI,Thrips simplex,thrips,0.0,1.0,,,,,,,309,174,212
+TULPU,,,2,2,0.0,2.0,0.0,1.0,1,NL,1,Central,2,ACEITU,Aceria tulipae,wheat curl mite,0.0,1.0,,,,,,,309,174,212
+1CUUG,Cucurbita,,1,1,0.0,1.0,0.0,1.0,1,GB,1,Central,1,2WEED,weed plants,weeds,0.0,1.0,,,,,,,309,174,243
+1RHOG,Rhododendron,,1,1,0.0,1.0,0.0,1.0,1,BE,1,Central,1,3PSPIT,PGR sprout inhibition,,0.0,1.0,2.0,2.0,1.0,1.0,2025.0,0.5,309,174,243
+3HBRC,head brassica crops,,1,1,0.0,1.0,0.0,1.0,1,GB,1,Central,1,MELIAE,Brassicogethes aeneus,pollen beetle,0.0,1.0,,,,,,,309,174,243
+BRSSP,spring turnip rape,,1,1,0.0,1.0,0.0,1.0,1,BE,1,Central,1,HYLEFL,Delia floralis,root fly,0.0,1.0,3.0,3.0,1.0,2.0,2025.0,0.3333333333333333,309,174,243
+ONBVI,sainfoin,,1,1,0.0,1.0,0.0,1.0,1,NL,1,Central,1,3MNCOT,monocotyledonous weeds,monocotyledonous weeds,0.0,1.0,9.0,8.0,9.0,0.0,2025.0,1.0,309,174,243
+VACCO ,,,1,1,0.0,1.0,0.0,1.0,1,GB,1,Central,1,1APHIF,Aphididae,aphid,0.0,1.0,,,,,,,309,174,243
+VITEVI,,galls caused by the generation feeding on underside of the leaves,1,1,0.0,1.0,0.0,1.0,1,HU,1,Central,1,VITEVI,Daktulosphaira vitifoliae,,0.0,1.0,,,,,,,309,174,243

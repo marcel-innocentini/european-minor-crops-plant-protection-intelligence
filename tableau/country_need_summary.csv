@@ -1,0 +1,27 @@
+isocountry,country_name,reported_needs,unique_crops,unique_pests,top50_priorities,lower_priorities
+AT,Austria,143,47,97,67,76
+BE,Belgium,183,63,108,50,123
+CH,Switzerland,162,59,86,50,108
+CY,Cyprus,72,35,51,51,20
+CZ,Czech Republic,24,1,24,10,14
+DE,Germany,167,49,100,45,120
+DK,Denmark,123,36,72,66,57
+EE,Estonia,1251,122,464,50,1201
+ES,Spain,91,38,73,50,41
+FI,Finland,122,44,79,50,71
+FR,France,546,104,326,50,496
+GB,United Kingdom,258,58,174,50,200
+GR,Greece,98,26,82,50,48
+HU,Hungary,136,64,97,49,75
+IE,Ireland,143,25,58,50,93
+IT,Italy,231,59,114,50,181
+LT,Lithuania,69,31,51,46,23
+LV,Latvia,54,24,41,37,9
+MK,North Macedonia,29,1,29,0,29
+NL,the Netherlands,572,101,251,52,511
+NO,Norway,341,65,179,50,288
+PL,Poland,100,20,71,50,50
+PT,Portugal,250,76,134,50,199
+SE,Sweden,560,90,273,51,509
+SI,Slovenia,1071,121,493,49,1022
+SK,Slovakia,123,50,73,28,95
