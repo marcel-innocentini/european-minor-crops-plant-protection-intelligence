@@ -1,0 +1,9 @@
+metric,value
+validated_mapped_crops,32.0
+complete_case_crops,31.0
+old_complete_cases,35.0
+intersection_complete_cases,31.0
+old_only_complete_cases,4.0
+new_only_complete_cases,0.0
+median_abs_rank_change_intersection,1.0
+max_abs_rank_change_intersection,4.0

@@ -1,0 +1,9 @@
+metric,strict_v2_value,old_43_mapping_value,delta_vs_old
+validated_eurostat_crops,39,,
+validated_eppo_codes,39,,
+area_rows,9132,10116.0,-984.0
+area_observed,7628,8541.0,-913.0
+pesticide_use_topclass_rows,9138,9558.0,-420.0
+integrated_rows,9132,10152.0,-1020.0
+rows_with_any_topclass_kg,187,199.0,-12.0
+rows_with_eumuda_crop_status,3192,3408.0,-216.0

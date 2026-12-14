@@ -1,0 +1,5 @@
+eurostat_crop_code,eurostat_crop_label,eppo_candidate_codes,mapping_status_v2,validation_evidence_class,validation_evidence_url
+V1000,Brassicas,1BRSG,T2_PUBLIC_EVIDENCE_REVIEW,no_direct_common_name_match,https://gd.eppo.int/taxon/1BRSG
+F2200,Kiwis,ATIDE,T2_PUBLIC_EVIDENCE_REVIEW,common_name_contains_target,https://gd.eppo.int/taxon/ATIDE
+F3300,Blueberries,VACCO,T2_PUBLIC_EVIDENCE_REVIEW,common_name_contains_target,https://gd.eppo.int/taxon/VACCO
+T1000,Oranges,CIDSI,T2_PUBLIC_EVIDENCE_REVIEW,common_name_contains_target,https://gd.eppo.int/taxon/CIDSI

@@ -1,0 +1,23 @@
+eurostat_crop_code,eurostat_crop_label,eppo_code,eppo_preferred_name,eppo_english_common_names,normalized_eurostat_target,evidence_class,decision,eppo_public_url
+R1000,Potatoes (including seed potatoes),SOLTU,Solanum tuberosum,potato,potato,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/SOLTU
+I4000,Hops,HUMLU,Humulus lupulus,common hop | hop | wild hop,hop,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/HUMLU
+V1000,Brassicas,1BRSG,Brassica,,brassica,no_direct_common_name_match,KEEP_PROVISIONAL,https://gd.eppo.int/taxon/1BRSG
+V2100,Leeks,ALLPO,Allium porrum,common leek | leek | purret,leek,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/ALLPO
+V2400,Endives,CICEN,Cichorium endivia,endive,endive,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/CICEN
+V3520,Watermelons,CITLA,Citrullus lanatus,citrul | egusi melon | water melon | watermelon,watermelon,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/CITLA
+V4100,Carrots,DAUCS,Daucus carota subsp. sativus,carrot | garden carrot,carrot,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/DAUCS
+F1110,Apples,MABSD,Malus domestica,apple,apple,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/MABSD
+F1120,Pears,PYUCO,Pyrus communis,common pear | pear,pear,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/PYUCO
+F1220,Nectarines,PRNPN,Prunus persica var. nucipersica,nectarine,nectarine,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/PRNPN
+F1230,Apricots,PRNAR,Prunus armeniaca,apricot,apricot,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/PRNAR
+F1241,Sour cherries,PRNCE,Prunus cerasus,amarello cherry | dwarf cherry | sour cherry | tart cherry,sour cherry,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/PRNCE
+F1242,Sweet cherries,PRNAV,Prunus avium,cherry | gean | mazzard | sweet cherry | wild cherry,sweet cherry,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/PRNAV
+F2200,Kiwis,ATIDE,Actinidia deliciosa,Chinese gooseberry | kiwi fruit,kiwi,common_name_contains_target,SUPPORTED_REVIEW_REQUIRED,https://gd.eppo.int/taxon/ATIDE
+F2300,Avocados,PEBAM,Persea americana,alligator pear | avocado | avocado pear | holly ghost pear,avocado,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/PEBAM
+F2400,Bananas,MUBPA,Musa x paradisiaca,banana | common banana | plantain,banana,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/MUBPA
+F3200,Raspberries,RUBID,Rubus idaeus,European red raspberry | raspberry | red raspberry | wild raspberry,raspberry,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/RUBID
+F3300,Blueberries,VACCO,Vaccinium corymbosum,high-bush blueberry,blueberry,common_name_contains_target,SUPPORTED_REVIEW_REQUIRED,https://gd.eppo.int/taxon/VACCO
+F3910,Gooseberries,RIBUC,Ribes uva-crispa,gooseberry | ogrose,gooseberry,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/RIBUC
+T1000,Oranges,CIDSI,Citrus x aurantium var. sinensis,sweet orange,orange,common_name_contains_target,SUPPORTED_REVIEW_REQUIRED,https://gd.eppo.int/taxon/CIDSI
+T2200,Clementines,CIDCL,Citrus x aurantium var. clementina,clementine,clementine,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/CIDCL
+O1000,Olives,OLVEU,Olea europaea,common olive | olive,olive,exact_common_name,PROMOTE_T2_VALIDATED,https://gd.eppo.int/taxon/OLVEU
