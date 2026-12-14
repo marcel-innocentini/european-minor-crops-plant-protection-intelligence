@@ -2,7 +2,7 @@
 
 Reproducible integration and analytical framework for public European minor-use, crop-production and pesticide-use evidence.
 
-**Status:** v0.2.0 strict-v2 public GitHub release — Zenodo record prepared; publication pending.
+**Status:** v0.2.0 strict-v2 public release — archived on Zenodo.
 
 **Version DOI:** https://doi.org/10.5281/zenodo.25207467  
 **Concept DOI (all versions):** https://doi.org/10.5281/zenodo.25207466
@@ -89,5 +89,5 @@ This is an independent analysis of public data and is not an official EPPO/MUCF 
 
 Original code and project documentation: MIT. Third-party data: original terms apply. Citation metadata: CITATION.cff.
 
-The reserved Zenodo DOI for **v0.2.0** is **10.5281/zenodo.25207467**; it becomes the public archival citation once the Zenodo record is published.  
+For this release, cite **v0.2.0** using DOI **10.5281/zenodo.25207467**.  
 For the evolving project across all versions, use concept DOI **10.5281/zenodo.25207466**.
