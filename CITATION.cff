@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or analytical framework, please cite this project and the underlying official data sources."
+title: "European Minor Crops & Plant Protection Data Intelligence"
+type: software
+authors:
+  - family-names: Innocentini
+    given-names: Marcel
+    orcid: "https://orcid.org/0009-0006-2409-0946"
+version: 0.2.0
+date-released: "2026-12-14"
+license: MIT
+keywords:
+  - minor uses
+  - plant protection
+  - EUMUDA
+  - Eurostat
+  - EPPO codes
+  - reproducible research
+  - data integration
+  - prioritisation
+abstract: "Reproducible integration and analytical framework for public European minor-use, crop-production and pesticide-use evidence, using a strict evidence-validated Eurostat-to-EPPO crosswalk."
