@@ -1,7 +1,7 @@
 # PUBLICATION CHECKLIST
 
 Updated: 2026-12-14
-Preferred analytical version: **v0.2.0 strict-v2 candidate**
+Preferred analytical version: **v0.2.0 strict-v2 public release**
 
 ## Data governance
 - [x] Official source endpoints documented
@@ -54,13 +54,13 @@ Preferred analytical version: **v0.2.0 strict-v2 candidate**
 - [ ] Final journal-formatted manuscript PDF/DOCX
 
 ## Public release
-- [ ] Public GitHub repository
+- [x] Public GitHub repository
 - [x] Repository licence and CITATION.cff prepared locally
-- [ ] Tagged public release
+- [x] Tagged public release v0.2.0
 - [x] Local strict-v2 release build/validation procedure passed
 - [x] External SHA-256 manifest procedure implemented
-- [ ] Zenodo archive
-- [ ] Real DOI inserted only after Zenodo deposit succeeds
+- [x] Zenodo archive
+- [x] Real DOI inserted: 10.5281/zenodo.25207467
 
 ## Candidate package
 - [x] Requirement-to-project evidence structure
