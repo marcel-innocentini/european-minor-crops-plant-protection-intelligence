@@ -168,3 +168,13 @@ The established pipeline passed 21/21 orchestrated steps and 9/9 integrity tests
 5. Complete a broader literature/novelty review.
 6. Freeze the strict-v2 methodology before journal-specific manuscript formatting and submission.
 7. Publish the next release candidate on GitHub and mint a Zenodo DOI only after the public release is stable.
+
+
+## Data and code availability
+
+The reproducible software, derived analytical outputs, documentation and release artefacts for version v0.2.0 are publicly archived at Zenodo under DOI **10.5281/zenodo.25207467**. The concept DOI for all versions is **10.5281/zenodo.25207466**.
+
+Source code and version-controlled documentation are available at:
+https://github.com/marcel-innocentini/european-minor-crops-plant-protection-intelligence
+
+Third-party source data remain subject to their original licensing and access terms; raw datasets are not relicensed by this project.
