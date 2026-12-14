@@ -1,5 +1,3 @@
-[Reading 87 lines from start (total: 87 lines, 0 remaining)]
-
 # European Minor Crops & Plant Protection Data Intelligence
 
 Reproducible integration and analytical framework for public European minor-use, crop-production and pesticide-use evidence.
@@ -87,5 +85,3 @@ This is an independent analysis of public data and is not an official EPPO/MUCF 
 ## Licence and citation
 
 Original code and project documentation: MIT. Third-party data: original terms apply. Citation metadata: CITATION.cff. A DOI will be added only after a successful Zenodo deposit; no placeholder DOI is used.
-
-[executed on device: DESKTOP-MNI1EJ6 (1b064f04-5d86-452a-8771-8a3091405c00)]
