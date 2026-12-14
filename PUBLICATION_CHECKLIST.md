@@ -54,7 +54,7 @@ Preferred analytical version: **v0.2.0 strict-v2 candidate**
 - [ ] Final journal-formatted manuscript PDF/DOCX
 
 ## Public release
-- [ ] Public GitHub repository
+- [x] Public GitHub repository
 - [x] Repository licence and CITATION.cff prepared locally
 - [ ] Tagged public release
 - [x] Local strict-v2 release build/validation procedure passed
