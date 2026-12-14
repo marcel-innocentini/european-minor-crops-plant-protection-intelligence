@@ -75,9 +75,9 @@ The v0.2.0 strict-v2 build/validation procedure is operational. The archive chec
 ## Public release status
 - Public GitHub repository: published.
 - Tagged GitHub release: v0.2.0 published.
-- Zenodo archive: record prepared; final publication pending.
-- Reserved version DOI: 10.5281/zenodo.25207467.
-- Reserved concept DOI (all versions): 10.5281/zenodo.25207466.
+- Zenodo archive: published.
+- Version DOI: 10.5281/zenodo.25207467.
+- Concept DOI (all versions): 10.5281/zenodo.25207466.
 
 ## Deliberately pending
 - Native Tableau workbook validation (Tableau not installed).
