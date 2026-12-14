@@ -172,7 +172,7 @@ The established pipeline passed 21/21 orchestrated steps and 9/9 integrity tests
 
 ## Data and code availability
 
-The Zenodo archival record for version v0.2.0 has reserved DOI **10.5281/zenodo.25207467**; this DOI should be treated as the public archival citation after final Zenodo publication. The concept DOI for all versions is **10.5281/zenodo.25207466**.
+The reproducible software, derived analytical outputs, documentation and release artefacts for version v0.2.0 are publicly archived at Zenodo under DOI **10.5281/zenodo.25207467**. The concept DOI for all versions is **10.5281/zenodo.25207466**.
 
 Source code and version-controlled documentation are available at:
 https://github.com/marcel-innocentini/european-minor-crops-plant-protection-intelligence
