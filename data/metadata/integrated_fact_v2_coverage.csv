@@ -1,0 +1,10 @@
+metric,value
+area_rows_input,10116
+integrated_rows_output,10116
+cardinality_preserved,1
+area_observed,8541
+rows_with_any_topclass_kg,196
+status_minor,2742
+status_major,594
+status_mixed_by_qualifier,36
+status_missing,6744

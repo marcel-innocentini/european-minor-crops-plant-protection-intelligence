@@ -1,0 +1,4 @@
+"scenario","max_abs_difference","pass"
+"MURPI_equal5",0,TRUE
+"MURPI_need_heavy",0,TRUE
+"MURPI_scale_balanced",0,TRUE

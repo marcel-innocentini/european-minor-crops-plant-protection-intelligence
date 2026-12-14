@@ -1,0 +1,7 @@
+granularity,mapping_tier,n
+aggregate_or_composite,AGGREGATE_NO_DIRECT_EPPO,93
+aggregate_parent,AGGREGATE_NO_DIRECT_EPPO,13
+individual_or_qualified,T1_EXACT_UNIQUE,21
+individual_or_qualified,T2_SINGULAR_UNIQUE,22
+individual_or_qualified,T3_AMBIGUOUS,9
+individual_or_qualified,T4_UNMATCHED_INDIVIDUAL,58

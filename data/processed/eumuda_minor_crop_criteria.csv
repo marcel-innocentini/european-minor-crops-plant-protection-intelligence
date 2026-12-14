@@ -1,0 +1,51 @@
+criterion,threshold,scope,country_iso,source_note
+Acreage,<30000 ha,Forestry,ES,National criteria table
+Acreage,<20000 ha,All unless otherwise specified,FR,National criteria table
+Acreage,<20000 ha,All unless otherwise specified,IT,National criteria table
+Acreage,<10000 ha,All unless otherwise specified,AT,National criteria table
+Acreage,<10000 ha,All unless otherwise specified,CZ,National criteria table
+Acreage,<10000 ha,All unless otherwise specified,DE,National criteria table
+Acreage,<10000 ha,Excluding forestry,ES,National criteria table
+Acreage,<10000 ha,All unless otherwise specified,IE,National criteria table
+Acreage,<10000 ha,All unless otherwise specified,LV,National criteria table
+Acreage,<10000 ha,All unless otherwise specified,PT,National criteria table
+Acreage,<10000 ha,All unless otherwise specified,SK,National criteria table
+Acreage,<8000 ha,All unless otherwise specified,FI,National criteria table
+Acreage,<6000 ha,All unless otherwise specified,HU,National criteria table
+Acreage,<5000 ha,All unless otherwise specified,LT,National criteria table
+Acreage,<5000 ha,Field crops,NL,National criteria table
+Acreage,<2500 ha,All unless otherwise specified,NO,National criteria table
+Acreage,<1000 ha,Field crops,CH,National criteria table
+Acreage,<1000 ha,Greenhouse crops,NL,National criteria table
+Acreage,<500 ha,Vegetables and fruits,CH,National criteria table
+Acreage,<1% of total acreage,Percentage criterion,EE,National criteria table
+Acreage,<2% of total acreage,Percentage criterion,PL,National criteria table
+Acreage,<0.0035% of total acreage,Very minor crop,SK,National criteria table
+Acreage,No threshold provided,Unspecified,BE,National criteria table
+Acreage,No threshold provided,Unspecified,GR,National criteria table
+Acreage,No threshold provided,Unspecified,SE,National criteria table
+Consumption,<7.5 g/day/capita,Dietary intake,EE,National criteria table
+Consumption,<7.5 g/day/capita,Dietary intake,ES,National criteria table
+Consumption,<7.5 g/day/capita,Dietary intake,PT,National criteria table
+Consumption,<1.5 g/day/capita,Dietary intake,CZ,National criteria table
+Consumption,<0.125 g/kg bw/day,Dietary intake,DE,National criteria table
+Consumption,<0.125 g/kg bw/day,Dietary intake,FR,National criteria table
+Consumption,No threshold provided,Dietary intake,BE,National criteria table
+Production volume,<40000 tonnes/year,Production volume,DE,National criteria table
+Production volume,<40000 tonnes/year,Production volume,FR,National criteria table
+Production volume,<1% of total plant production volume,Percentage criterion,EE,National criteria table
+Production volume,No threshold provided,Production volume,BE,National criteria table
+Production volume,No threshold provided,Production volume,GR,National criteria table
+Crop type,Category rule,"Greenhouse; horticulture; autumn-sown oilseeds; winter cereals except winter wheat and winter rye",FI,National criteria table
+Crop type,Category rule,"Fruits; vegetables; ornamentals",SE,National criteria table
+Crop type,Category rule,"Forestry; ornamentals",IT,National criteria table
+Crop type,Category rule,"All crops except grass; oats; barley; forage maize; wheat; sugar beet; dry harvest field beans; canola; potatoes other than seed potatoes",GB,National criteria table
+Deduction,Not in national major crop list,All unlisted major crops considered minor,DK,National criteria table
+Deduction,Not in national major crop list,All unlisted major crops considered minor,NO,National criteria table
+Deduction,Not in national major crop list,All unlisted major crops considered minor,RO,National criteria table
+None,No definition provided,Unspecified,CY,National criteria table
+None,No definition provided,Unspecified,IS,National criteria table
+None,No definition provided,Unspecified,LI,National criteria table
+None,No definition provided,Unspecified,LU,National criteria table
+None,No definition provided,Unspecified,MT,National criteria table
+None,No definition provided,Unspecified,SI,National criteria table
