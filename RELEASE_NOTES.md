@@ -1,8 +1,12 @@
 # Release notes
 
-## v0.2.0 - strict-v2 candidate release
+## v0.2.0 - strict-v2 public release
 
-Status: not yet publicly released.
+Status: publicly released on 2026-12-14.
+
+- GitHub release: https://github.com/marcel-innocentini/european-minor-crops-plant-protection-intelligence/releases/tag/v0.2.0
+- Version DOI: https://doi.org/10.5281/zenodo.25207467
+- Concept DOI: https://doi.org/10.5281/zenodo.25207466
 
 ### Major change
 This candidate supersedes the local v0.1.0 candidate as the preferred release package. The main analytical path no longer accepts all singular/plural Eurostat-to-EPPO candidates automatically.
@@ -62,7 +66,7 @@ The strict-v2 analytical set therefore uses 39 validated mappings: 21 T1 exact d
 - Pesticide-use reporting is sparse and non-random.
 - Native Tableau workbook is not provided because Tableau is not installed/tested on the development device.
 - Raw/third-party data are governed by their original licences and are not relicensed under MIT.
-- No Zenodo DOI is claimed until a real public deposit succeeds.
+- Zenodo version DOI: 10.5281/zenodo.25207467.
 
 ## v0.1.0 - superseded local candidate
 The earlier candidate used 43 operational crop mappings (T1 plus all T2 candidates). It is retained locally for reproducibility/sensitivity comparison but should not be used as the preferred public release.
