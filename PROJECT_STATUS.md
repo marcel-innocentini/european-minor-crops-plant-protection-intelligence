@@ -1,7 +1,7 @@
 # PROJECT STATUS
 
 Updated: 2026-12-14
-Preferred analytical version: **v0.2.0 strict-v2 candidate**
+Preferred analytical version: **v0.2.0 strict-v2 public release**
 
 ## Analytical core
 COMPLETE for the current public-data scope.
@@ -72,10 +72,14 @@ The v0.1.0 local candidate is superseded.
 
 The v0.2.0 strict-v2 build/validation procedure is operational. The archive checksum is intentionally maintained only in the external release manifest so that package contents do not contain a self-referential archive hash.
 
-## External blockers / deliberately pending
-- Public GitHub repository creation.
-- Tagged public GitHub release.
-- Zenodo archive and real DOI.
+## Public release status
+- Public GitHub repository: published.
+- Tagged GitHub release: v0.2.0 published.
+- Zenodo archive: published.
+- Version DOI: 10.5281/zenodo.25207467.
+- Concept DOI (all versions): 10.5281/zenodo.25207466.
+
+## Deliberately pending
 - Native Tableau workbook validation (Tableau not installed).
 - Independent expert benchmark for MURPI.
 - Journal-specific final manuscript formatting/submission.
